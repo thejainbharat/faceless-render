@@ -1,0 +1,19 @@
+{
+ "name": "sperm-whale-sleep-4",
+ "tag": "prep-sperm-whale-sleep-4-1128-184127",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,2.5",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
