@@ -1,0 +1,57 @@
+{
+ "title": "Sperm whale sleep chapter 3: The loudest animal",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "University of St Andrews news, 'Drifting off to sleep' (news.st-andrews.ac.uk/archive/drifting-off-to-sleep/): Miller et al., Current Biology, Feb 2008; suction-cup tags on 59 whales, drift dives, 7.1% of tag time, most often 6pm to midnight, six whales filmed off Northern Chile by Luke Rendell's team, three of six unusually unresponsive until the boat accidentally touched one, eyes appear shut, 'first evidence that whales in the wild may sleep with both sides of the brain', may sleep less than any other mammal in the wild.",
+  "Miller, Aoki, Rendell, Amano 2008, 'Stereotypical resting behavior of the sperm whale', Current Biology 18: R21-R23 (pubmed.ncbi.nlm.nih.gov/18177706): drift dives 7.1% of recording time, 6pm to midnight most frequent, group non-responsive to a vessel until it touched them.",
+  "National Geographic, 'Sperm whales nap' (nationalgeographic.com/photography/article/sperm-whales-nap-sleeping-photography-spd): vertical sleep, about 7% of the day, first documented by the 2008 Current Biology study, tags on 59 whales, whales did not wake until a ship with its engines off bumped them.",
+  "NOAA Fisheries, Sperm Whale species page (fisheries.noaa.gov/species/sperm-whale): largest toothed whale, up to 52 ft and 45 tons, dives routinely to 2,000 ft lasting about 45 minutes, diet squid, sharks, skates and fish, up to 10 minutes at the surface between dives, named for the waxy substance in the head; and NOAA science blog 'Diving deep: sperm whale clicks': dives average 45 minutes, clicks speed into a buzz, 'sperm whale clicks are the loudest animal sound on Earth'.",
+  "National Geographic, Sperm whale facts (nationalgeographic.com/animals/mammals/facts/sperm-whale): dives to 3,280 ft and up to 90 minutes, about a ton of fish and squid a day, 'largest brain of any creature known to have lived on Earth', communal childcare, spermaceti function not understood.",
+  "Guinness World Records, loudest animal sound (guinnessworldrecords.com/world-records/70669-loudest-animal-sound): sperm whale, Moehl et al. 2003, Journal of the Acoustical Society of America.",
+  "Discover Magazine, 'Sperm whales have the biggest brains' (discovermagazine.com/sperm-whales-have-the-biggest-brains-but-how-smart-are-they-44305) and Discover Wildlife 'What animal has the biggest brain' (discoverwildlife.com/animal-facts/animal-biggest-brain): sperm whale brain about 7 to 9 kg against about 1.4 kg for a human.",
+  "MIT News, 'CSAIL and CETI explore the sperm whale alphabet' (news.mit.edu/2024/csail-ceti-explores-sperm-whale-alphabet-0507) and Sharma et al., Nature Communications 15:3617 (2024): about 9,000 codas from Eastern Caribbean whales, combinatorial structure, meaning not yet known."
+ ],
+ "lines": [
+  {
+   "text": "Quick recap. The sperm whale is a huge air breathing hunter that dives for squid in the dark.",
+   "caps": "Quick recap. The sperm | whale is a huge air | breathing hunter that | dives for squid in the | dark."
+  },
+  {
+   "text": "To find its food, it sends out clicks, and NOAA, the American ocean agency, says sperm whale clicks are the loudest animal sound on Earth.",
+   "caps": "To find its food, it | sends out clicks, and | NOAA, the American | ocean agency, says | sperm whale clicks are | the loudest animal | sound on Earth."
+  },
+  {
+   "text": "The whale listens for the echoes, and as it closes in on something, the clicks speed up into a rapid fire buzz.",
+   "caps": "The whale listens for | the echoes, and as it | closes in on | something, the clicks | speed up into a rapid | fire buzz."
+  },
+  {
+   "text": "Their name comes from a waxy oil in their enormous heads. Scientists think it helps the whale focus its sound, though they are still working out exactly how it works.",
+   "caps": "Their name comes from | a waxy oil in their | enormous heads. | Scientists think it | helps the whale focus | its sound, though they | are still working out | exactly how it works."
+  },
+  {
+   "text": "Behind all of that is the biggest brain of any animal known to have lived, about five times the size of yours.",
+   "caps": "Behind all of that is | the biggest brain of | any animal known to | have lived, about five | times the size of | yours."
+  },
+  {
+   "text": "And these whales talk. They use short patterns of clicks called codas.",
+   "caps": "And these whales talk. | They use short | patterns of clicks | called codas."
+  },
+  {
+   "text": "In two thousand twenty four, researchers studied about nine thousand of those codas from whales in the Eastern Caribbean, and found that the patterns have a structure, a bit like an alphabet.",
+   "caps": "In two thousand twenty | four, researchers | studied about nine | thousand of those | codas from whales in | the Eastern Caribbean, | and found that the | patterns have a | structure, a bit like | an alphabet."
+  },
+  {
+   "text": "What the codas mean is still unknown.",
+   "caps": "What the codas mean is | still unknown."
+  },
+  {
+   "text": "So here is a loud, clever, talkative animal. What does it look like when it goes completely quiet? To find out, researchers had to follow whales underwater.",
+   "caps": "So here is a loud, | clever, talkative | animal. What does it | look like when it goes | completely quiet? To | find out, researchers | had to follow whales | underwater."
+  }
+ ]
+}
