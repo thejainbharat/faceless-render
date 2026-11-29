@@ -1,0 +1,55 @@
+{
+ "duration": 62.486,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The rocks are called polymetallic nodules, and they contain metals such as manganese and cobalt that are used to make batteries.",
+   "start": 0.25,
+   "end": 8.174
+  },
+  {
+   "i": 1,
+   "text": "A survey in 2016 described them as valuable sources of metals such as copper, nickel and cobalt.",
+   "start": 8.474,
+   "end": 16.268
+  },
+  {
+   "i": 2,
+   "text": "But they are not just lumps of metal, because the seabed there is home to anemones and sea cucumbers, along with a lot of smaller life.",
+   "start": 16.568,
+   "end": 24.959
+  },
+  {
+   "i": 3,
+   "text": "In that same 2016 survey of one exploration area in the zone, more than half the species collected were new to science.",
+   "start": 25.259,
+   "end": 34.101
+  },
+  {
+   "i": 4,
+   "text": "And the University of Hawaii release says most of the megafaunal diversity there appears to depend on the nodules themselves.",
+   "start": 34.401,
+   "end": 42.846
+  },
+  {
+   "i": 5,
+   "text": "That survey was published in Scientific Reports, and it found that approximately half of the animal types recorded occurred only on nodules.",
+   "start": 43.146,
+   "end": 52.185
+  },
+  {
+   "i": 6,
+   "text": "So the animals are not the only life down there, and the team tested whether microbes were making the oxygen.",
+   "start": 52.485,
+   "end": 59.188
+  },
+  {
+   "i": 7,
+   "text": "That test is where the mercury comes in.",
+   "start": 59.488,
+   "end": 61.686
+  }
+ ]
+}

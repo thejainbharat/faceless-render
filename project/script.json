@@ -1,0 +1,46 @@
+{
+ "title": "Dark oxygen rocks chapter 2: The rocks and what lives on them",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "See /data/home/items/20261130-ffo-dark-oxygen-rocks/facts.md"
+ ],
+ "lines": [
+  {
+   "text": "The rocks are called polymetallic nodules, and they contain metals such as manganese and cobalt that are used to make batteries.",
+   "caps": "The rocks are called | polymetallic nodules, | and they contain | metals such as | manganese and cobalt | that are used to make | batteries."
+  },
+  {
+   "text": "A survey in 2016 described them as valuable sources of metals such as copper, nickel and cobalt.",
+   "caps": "A survey in 2016 | described them as | valuable sources of | metals such as copper, | nickel and cobalt."
+  },
+  {
+   "text": "But they are not just lumps of metal, because the seabed there is home to anemones and sea cucumbers, along with a lot of smaller life.",
+   "caps": "But they are not just | lumps of metal, | because the seabed | there is home to | anemones and sea | cucumbers, along with | a lot of smaller life."
+  },
+  {
+   "text": "In that same 2016 survey of one exploration area in the zone, more than half the species collected were new to science.",
+   "caps": "In that same 2016 | survey of one | exploration area in | the zone, more than | half the species | collected were new to | science."
+  },
+  {
+   "text": "And the University of Hawaii release says most of the megafaunal diversity there appears to depend on the nodules themselves.",
+   "caps": "And the University of | Hawaii release says | most of the megafaunal | diversity there | appears to depend on | the nodules | themselves."
+  },
+  {
+   "text": "That survey was published in Scientific Reports, and it found that approximately half of the animal types recorded occurred only on nodules.",
+   "caps": "That survey was | published in | Scientific Reports, | and it found that | approximately half of | the animal types | recorded occurred only | on nodules."
+  },
+  {
+   "text": "So the animals are not the only life down there, and the team tested whether microbes were making the oxygen.",
+   "caps": "So the animals are not | the only life down | there, and the team | tested whether | microbes were making | the oxygen."
+  },
+  {
+   "text": "That test is where the mercury comes in.",
+   "caps": "That test is where the | mercury comes in."
+  }
+ ]
+}

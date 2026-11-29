@@ -1,0 +1,17 @@
+{
+ "name": "dark-oxygen-rocks-2",
+ "tag": "prep-dark-oxygen-rocks-2-1129-195908",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,17,36.5,41,48.5,60.8",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
