@@ -1,0 +1,61 @@
+{
+ "duration": 85.923,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Quick recap. Three alligators went down, and each one ended in a different way.",
+   "start": 0.25,
+   "end": 5.158
+  },
+  {
+   "i": 1,
+   "text": "One was swarmed by giant isopods in less than a day. One was dragged away, probably by a big shark. And one was stripped to the bone, and then settled by a new kind of zombie worm.",
+   "start": 5.458,
+   "end": 17.89
+  },
+  {
+   "i": 2,
+   "text": "Now put those three stories together, because they tell us something. Down there, food is so rare that when something big lands, it gets found fast, and almost nothing is wasted.",
+   "start": 18.19,
+   "end": 29.313
+  },
+  {
+   "i": 3,
+   "text": "We already knew that from whales. Scientists have counted more than four hundred different kinds of animals living on whale falls around the world.",
+   "start": 29.613,
+   "end": 38.27
+  },
+  {
+   "i": 4,
+   "text": "And some scientists think those falls work like stepping stones, little islands of food across the dark sea floor, that some deep sea animals use to get from one place to the next.",
+   "start": 38.57,
+   "end": 50.241
+  },
+  {
+   "i": 5,
+   "text": "The alligators show that it is not just a whale thing. A very different animal, a reptile that lives in swamps, got the same treatment, with scavengers, a shark, and bone eating worms.",
+   "start": 50.541,
+   "end": 63.007
+  },
+  {
+   "i": 6,
+   "text": "It also shows how much life down there depends on a slow rain of dead things from above.",
+   "start": 63.307,
+   "end": 68.823
+  },
+  {
+   "i": 7,
+   "text": "So the next time you hear about something big sinking into the sea, remember that it does not simply vanish. Within a day, something is already on its way.",
+   "start": 69.123,
+   "end": 78.594
+  },
+  {
+   "i": 8,
+   "text": "If you could sink anything down there and watch what came to eat it, what would you pick? Tell me in the comments.",
+   "start": 78.894,
+   "end": 85.123
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "gator-fall-deep-sea-5",
+ "tag": "prep-gator-fall-deep-sea-5-1129-082849",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "1,5,10",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
