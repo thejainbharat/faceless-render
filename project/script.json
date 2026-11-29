@@ -1,0 +1,55 @@
+{
+ "title": "Gator fall chapter 5: Why it matters",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "McClain CR, Nunnally C, Dixon R, Rouse GW, Benfield M (2019) 'Alligators in the abyss: The first experimental reptilian food fall in the deep ocean', PLoS ONE 14(12): e0225345, https://pmc.ncbi.nlm.nih.gov/articles/PMC6924670 : three alligators, about 2,000 m, northern Gulf of Mexico, early 2019; giant isopods already feeding at the first look about 20.5 h in; third alligator missing at 8 days, only marking float and weight left, weight and line found 8.3 m away, probably dragged by a large shark (sleeper, sixgill); second alligator soft tissue gone at 51 days with Osedax, a new unnamed species, first Osedax in the Gulf of Mexico and on crocodilian bone.",
+  "Gizmodo, 'Dead alligators dropped to the bottom of the sea make for a gory feast', https://gizmodo.com/dead-alligators-dropped-to-the-bottom-of-the-sea-make-f-1840927625 : third alligator gone after 8 days, depression and marker left, drag marks to the weight and rope about 9 m away, suspects Greenland or sixgill shark; isopods penetrated the hide in under 24 hours; second alligator stripped of flesh at 51 days; new Osedax species, first in the Gulf and first on alligator bones.",
+  "ScienceAlert, 'Scientists dropped alligators on the seafloor and the giant bugs came creeping', https://www.sciencealert.com/scientists-dropped-alligators-on-the-seafloor-and-the-giant-bugs-came-creeping : two kilometres deep in the Gulf of Mexico, isopods within 24 hours, McClain of LUMCON.",
+  "Syfy Wire, 'Now we know the gory details of how dead things get devoured on the seafloor', https://www.syfy.com/syfy-wire/how-dead-things-get-devoured-on-the-seafloor : one carcass taken by a shark, believed six-gill or Greenland shark; isopods inside the body cavity faster than the team could believe.",
+  "Yahoo / news.com.au, 'Eerie video shows giant bugs devouring alligator on ocean floor', https://au.news.yahoo.com/amphtml/eerie-video-shows-giant-bugs-devouring-alligator-ocean-floor-073317445.html and Fox News 'Louisiana scientists drop dead alligator into sea, watch as it's devoured by giant pill bugs': football-sized isopods, pill bug relatives, expected a couple of days, took about 18 hours.",
+  "Whale fall background (from the earlier Fold & Find Out whale fall video, sources there): Smith, Glover et al. 2015, Annual Review of Marine Science; Scientific American 'Life at the Bottom' (sleeper sharks tear chunks, hagfish); MBARI and Rouse et al. 2004, Science (Osedax found 2002 in Monterey Canyon, no mouth or gut, roots, symbiotic bacteria); Scripps / Tresguerres et al. 2013 (root acid); NOAA / NHM London (whale falls, more than 400 species)."
+ ],
+ "lines": [
+  {
+   "text": "Quick recap. Three alligators went down, and each one ended in a different way.",
+   "caps": "Quick recap. Three | alligators went down, | and each one ended in | a different way."
+  },
+  {
+   "text": "One was swarmed by giant isopods in less than a day. One was dragged away, probably by a big shark. And one was stripped to the bone, and then settled by a new kind of zombie worm.",
+   "caps": "One was swarmed by | giant isopods in less | than a day. One was | dragged away, probably | by a big shark. And | one was stripped to | the bone, and then | settled by a new kind | of zombie worm."
+  },
+  {
+   "text": "Now put those three stories together, because they tell us something. Down there, food is so rare that when something big lands, it gets found fast, and almost nothing is wasted.",
+   "caps": "Now put those three | stories together, | because they tell us | something. Down there, | food is so rare that | when something big | lands, it gets found | fast, and almost | nothing is wasted."
+  },
+  {
+   "text": "We already knew that from whales. Scientists have counted more than four hundred different kinds of animals living on whale falls around the world.",
+   "caps": "We already knew that | from whales. | Scientists have | counted more than four | hundred different | kinds of animals | living on whale falls | around the world."
+  },
+  {
+   "text": "And some scientists think those falls work like stepping stones, little islands of food across the dark sea floor, that some deep sea animals use to get from one place to the next.",
+   "caps": "And some scientists | think those falls work | like stepping stones, | little islands of food | across the dark sea | floor, that some deep | sea animals use to get | from one place to the | next."
+  },
+  {
+   "text": "The alligators show that it is not just a whale thing. A very different animal, a reptile that lives in swamps, got the same treatment, with scavengers, a shark, and bone eating worms.",
+   "caps": "The alligators show | that it is not just a | whale thing. A very | different animal, a | reptile that lives in | swamps, got the same | treatment, with | scavengers, a shark, | and bone eating worms."
+  },
+  {
+   "text": "It also shows how much life down there depends on a slow rain of dead things from above.",
+   "caps": "It also shows how much | life down there | depends on a slow rain | of dead things from | above."
+  },
+  {
+   "text": "So the next time you hear about something big sinking into the sea, remember that it does not simply vanish. Within a day, something is already on its way.",
+   "caps": "So the next time you | hear about something | big sinking into the | sea, remember that it | does not simply | vanish. Within a day, | something is already | on its way."
+  },
+  {
+   "text": "If you could sink anything down there and watch what came to eat it, what would you pick? Tell me in the comments.",
+   "caps": "If you could sink | anything down there | and watch what came to | eat it, what would you | pick? Tell me in the | comments."
+  }
+ ]
+}
