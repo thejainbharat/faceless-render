@@ -1,0 +1,62 @@
+{
+ "title": "5 Animals That Seem to Break Physics",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.24,
+ "music": "bed",
+ "sources": [
+  "Berkeley News 2006, trap-jaw ant Odontomachus bauri: jaws close at 35 to 64 m/s (78 to 145 mph), jaw strike against the ground flings the ant into the air; Nature News 2006",
+  "National Geographic, 'The mantis shrimp has the world's fastest punch': club edge about 50 mph, up to 10,000 times gravity, bubbles collapse and release energy; UT Marine Science Institute",
+  "MIT News 2015, bombardier beetle: pulsating jet of almost boiling liquid from a chemical reaction; Wikipedia, Bombardier beetle",
+  "Guinness World Records, highest jump by an insect: froghopper 70 cm, more than 414 times its body weight; Wikipedia, Froghopper",
+  "EurekAlert 2016 and Physics World, click beetles: more than 20 body lengths without using legs, latch and spring"
+ ],
+ "lines": [
+  {
+   "text": "This ant shuts its jaws at up to about a hundred and forty five miles an hour, so fast it can throw itself into the air.",
+   "caps": "This *ant | shuts its *jaws | at up to about | a hundred | and forty five | *miles an hour | so fast | it can *throw itself | into the *air"
+  },
+  {
+   "text": "It is the first of five animals that seem to break the rules of physics.",
+   "caps": "It is the *first | of *five animals | that seem to | *break the rules | of *physics"
+  },
+  {
+   "text": "Number two, the mantis shrimp, whose club edge travels at about fifty miles an hour.",
+   "caps": "Number *two | the *mantis shrimp | whose *club edge | travels at about | *fifty | miles an hour"
+  },
+  {
+   "text": "It speeds up at up to ten thousand times gravity, and the bubbles that makes release a lot of energy when they collapse.",
+   "caps": "It speeds up | at up to | *ten thousand | times *gravity | and the *bubbles | that makes | release a lot | of *energy | when they *collapse"
+  },
+  {
+   "text": "Number three, the bombardier beetle, fires a pulsing jet of liquid that is almost boiling.",
+   "caps": "Number *three | the *bombardier beetle | fires a *pulsing jet | of liquid | that is | almost *boiling"
+  },
+  {
+   "text": "The heat comes from a chemical reaction inside the beetle.",
+   "caps": "The *heat | comes from | a *chemical reaction | inside the *beetle"
+  },
+  {
+   "text": "Number four, the froghopper, jumps up to seventy centimeters.",
+   "caps": "Number *four | the *froghopper | jumps up to | *seventy | centimeters"
+  },
+  {
+   "text": "That takes more than four hundred times its own body weight in force.",
+   "caps": "That takes | more than | *four hundred times | its own | *body weight | in force"
+  },
+  {
+   "text": "But the last one jumps without even using its legs.",
+   "caps": "But the *last one | jumps | without even | using its *legs"
+  },
+  {
+   "text": "Number five, the click beetle, goes over twenty body lengths, with a latch and a spring.",
+   "caps": "Number *five | the *click beetle | goes over | *twenty | body lengths | with a *latch | and a *spring"
+  },
+  {
+   "text": "So which is hardest to believe, the ant that flings itself, or the beetle that jumps without using its legs?",
+   "caps": "So which is | *hardest | to believe | the *ant | that flings itself | or the *beetle | that jumps without | using its *legs"
+  }
+ ]
+}
