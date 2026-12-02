@@ -1,0 +1,60 @@
+{
+ "title": "Tiny Animals That Scare Off Giants",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [
+  "Wikipedia, Eastern kingbird: weighing 33-55 g; aggressively defend their territory, even against much larger birds",
+  "Audubon Field Guide, Eastern Kingbird: 1.2-1.9 oz (33-55 g); Ocracoke Observer 2015: kingbirds will attack and drive off much larger birds",
+  "Wikipedia, Fork-tailed drongo: often attacking and driving away much larger animals, including birds of prey, when their nest is in danger",
+  "University of Iceland, first detailed descriptions of interactions between pilot whales and killer whales: pilot whales moved towards killer whales, who generally fled; killer whales have no natural predators",
+  "ScienceAlert: no direct physical attacks by pilot whales on orcas have been reported",
+  "Wikipedia, African bush elephant: fully grown males weigh 6.0 t on average",
+  "Scientific American, Thoughtful Animal, Elephants say bee-ware: recorded angry bees played to elephant groups, some got white noise; elephants moved away farther and faster for bees"
+ ],
+ "lines": [
+  {
+   "text": "This bird weighs between thirty three and fifty five grams, and it drives off birds far bigger than itself.",
+   "caps": "This *bird | weighs between | *thirty three | and *fifty five | *grams | and it *drives off | birds far | *bigger | than itself"
+  },
+  {
+   "text": "I'll tell you which one it is at number one, but first three more animals that make bigger ones back off.",
+   "caps": "I'll tell you | which *one | it is at | number *one | but first | *three more | *animals | that make | bigger ones | *back off"
+  },
+  {
+   "text": "Number four is the fork tailed drongo, which readily mobs much larger birds near its nest, birds of prey included.",
+   "caps": "Number *four | is the | *fork tailed | *drongo | which readily | *mobs | much larger *birds | near its *nest | birds of *prey | included"
+  },
+  {
+   "text": "Number three is the pilot whale, and near Iceland, when pilot whales swim toward killer whales, the killer whales generally flee.",
+   "caps": "Number *three | is the | *pilot whale | and near *Iceland | when pilot whales | *swim toward | killer whales | the killer whales | generally *flee"
+  },
+  {
+   "text": "Orcas have no natural predators, and no physical attack by the pilot whales has been reported.",
+   "caps": "*Orcas | have no | natural *predators | and no | *physical attack | by the pilot whales | has been *reported"
+  },
+  {
+   "text": "Number two is bees, and here's where it gets odd, because scientists only played recordings of angry bees to groups of elephants.",
+   "caps": "Number *two | is *bees | and here's | where it gets *odd | because *scientists | only played | *recordings | of angry bees | to groups | of *elephants"
+  },
+  {
+   "text": "A fully grown male African bush elephant weighs about six tons, and the elephants moved away from the buzzing, farther and faster than from white noise.",
+   "caps": "A fully grown | male *African | bush elephant | weighs about | six *tons | and the elephants | *moved away | from the buzzing | *farther | and *faster | than from | *white noise"
+  },
+  {
+   "text": "So a sound alone was enough to send them off.",
+   "caps": "So a *sound | *alone | was *enough | to send them | *off"
+  },
+  {
+   "text": "And number one is the eastern kingbird, which will attack and drive off much larger birds that fly through its territory.",
+   "caps": "And number *one | is the | *eastern kingbird | which will *attack | and drive off | much *larger birds | that fly through | its *territory"
+  },
+  {
+   "text": "So which of these would you have bet on before you knew?",
+   "caps": "So *which | of these | would you | have *bet on | before you *knew"
+  }
+ ]
+}
