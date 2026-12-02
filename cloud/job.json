@@ -1,0 +1,17 @@
+{
+ "name": "great-whites-flee-orcas-5",
+ "tag": "prep-great-whites-flee-orcas-5-1202-202144",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.3,7.6,28.6,30.5,40,49,62,77",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

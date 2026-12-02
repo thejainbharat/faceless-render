@@ -1,0 +1,50 @@
+{
+ "title": "Great whites flee orcas chapter 5: What nobody knows",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Scientific Reports, Jorgensen et al 2019",
+  "Monterey Bay Aquarium via ScienceDaily",
+  "Scientific American",
+  "National Geographic",
+  "Natural History Museum"
+ ],
+ "lines": [
+  {
+   "text": "After that 2009 visit, three tagged sharks that had been somewhere else did swim back to the island.",
+   "caps": "After that 2009 visit, | three tagged sharks | that had been | somewhere else did | swim back to the | island."
+  },
+  {
+   "text": "They stayed for fifteen minutes, one hour and eleven hours, when the average stay is thirty five days.",
+   "caps": "They stayed for | fifteen minutes, one | hour and eleven hours, | when the average stay | is thirty five days."
+  },
+  {
+   "text": "In other words they poked around and left almost immediately.",
+   "caps": "In other words they | poked around and left | almost immediately."
+  },
+  {
+   "text": "Normally these sharks hang around for weeks or months, and it can take almost a full year before they feel comfortable coming back.",
+   "caps": "Normally these sharks | hang around for weeks | or months, and it can | take almost a full | year before they feel | comfortable coming | back."
+  },
+  {
+   "text": "So why do they go? Researchers aren't sure whether the sharks avoid orcas out of fear of getting eaten, or because the two of them compete over the same seals.",
+   "caps": "So why do they go? | Researchers aren't | sure whether the | sharks avoid orcas out | of fear of getting | eaten, or because the | two of them compete | over the same seals."
+  },
+  {
+   "text": "The Farallon team drew no conclusions about whether the orcas are hunting the sharks or just bullying the competition away from the elephant seals.",
+   "caps": "The Farallon team drew | no conclusions about | whether the orcas are | hunting the sharks or | just bullying the | competition away from | the elephant seals."
+  },
+  {
+   "text": "And in South Africa the biggest open question, according to National Geographic, is whether the pair's hunting behavior is unique, because scientists say other orcas are also capable of attacks like this.",
+   "caps": "And in South Africa | the biggest open | question, according to | National Geographic, | is whether the pair's | hunting behavior is | unique, because | scientists say other | orcas are also capable | of attacks like this."
+  },
+  {
+   "text": "So one of the most feared predators in the ocean will give up its preferred hunting ground for up to a year because a few orcas swam past, sometimes for less than an hour, and the question nobody can answer yet is why the sharks run.",
+   "caps": "So one of the most | feared predators in | the ocean will give up | its preferred hunting | ground for up to a | year because a few | orcas swam past, | sometimes for less | than an hour, and the | question nobody can | answer yet is why the | sharks run."
+  }
+ ]
+}
