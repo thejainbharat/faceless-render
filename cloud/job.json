@@ -1,0 +1,18 @@
+{
+ "name": "animals-break-physics-five",
+ "tag": "prep-animals-break-physics-five-1202-191449",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
