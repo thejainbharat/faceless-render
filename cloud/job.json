@@ -1,0 +1,17 @@
+{
+ "name": "seal-barely-sleeps",
+ "tag": "prep-seal-barely-sleeps-1202-192211",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,4.8,7.5,12,16,19,27,33,41,46,55",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
