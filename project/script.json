@@ -1,0 +1,87 @@
+{
+ "title": "This Seal Falls Asleep While Sinking Into the Deep",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.24,
+ "music": "bed",
+ "sources": [
+  "UC San Diego Today, https://today.ucsd.edu/story/elephant-seals-drift-off-to-sleep-while-diving-far-below-the-ocean-surface : average just 2 hours of sleep per day at sea; sleep about 10 minutes at a time during deep dives; sleep paralysis turns them upside down and they drift downwards (Kendall-Bar et al, Science, April 2023)",
+  "NPR, https://www.npr.org/2023/04/20/1170967518/think-youre-tired-this-animal-goes-for-months-with-only-two-hours-of-sleep-a-day : months at sea, about two hours of sleep per day in ten minute naps; flip upside down and spin 360 degrees while sinking like a falling leaf; wake after five to ten minutes and swim up",
+  "National Wildlife Federation, https://www.nwf.org/Magazines/National-Wildlife/2007/Bedtime-Stories : for the first month after birth killer whale moms and calves do not have normal sleep; dolphins sleep with half the brain at a time",
+  "Scientific American, https://www.scientificamerican.com/article/newborn-cetaceans-skip-sl/ : newborn whales and dolphins do not sleep during the first month; after about a month calves start to rest",
+  "ScienceDaily, https://www.sciencedaily.com/releases/2018/06/180607112753.htm and Lyamin et al, Current Biology 2018 abstract : in water northern fur seals sleep with one brain hemisphere at a time and go without REM sleep for days or weeks",
+  "EurekAlert, https://www.eurekalert.org/news-releases/478063 and National Geographic : male pectoral sandpipers active up to 95 percent of the three week mating period; males that slept least sired the most young (Lesku et al, Science, 2012)"
+ ],
+ "lines": [
+  {
+   "text": "This seal spends months at sea and sleeps about two hours a day,",
+   "caps": "This *seal | spends *months | at sea | and *sleeps | about *two hours | a day"
+  },
+  {
+   "text": "so where does it nap?",
+   "caps": "so *where | does it *nap"
+  },
+  {
+   "text": "Scientists found it falls asleep in the middle of a dive,",
+   "caps": "*Scientists found | it falls *asleep | in the *middle | of a *dive"
+  },
+  {
+   "text": "in naps of about ten minutes.",
+   "caps": "in *naps | of about | *ten minutes"
+  },
+  {
+   "text": "It loses control of its body and flips upside down,",
+   "caps": "It *loses control | of its *body | and *flips | *upside down"
+  },
+  {
+   "text": "then spins as it sinks, like a falling leaf.",
+   "caps": "then *spins | as it *sinks | like a | *falling leaf"
+  },
+  {
+   "text": "Then it wakes up and swims back to the surface.",
+   "caps": "Then it *wakes up | and *swims back | to the *surface"
+  },
+  {
+   "text": "And honestly that's only the first of five animals that barely sleep.",
+   "caps": "And *honestly | that's only | the *first | of *five animals | that *barely sleep"
+  },
+  {
+   "text": "Killer whale mothers and their calves don't have normal sleep for the first month after birth.",
+   "caps": "*Killer whale | *mothers | and their *calves | don't have | *normal sleep | for the first *month | after *birth"
+  },
+  {
+   "text": "Dolphins get by sleeping with half the brain,",
+   "caps": "*Dolphins | get by *sleeping | with *half | the *brain"
+  },
+  {
+   "text": "so one half rests while the other half stays awake.",
+   "caps": "so *one half *rests | while the | other half | stays *awake"
+  },
+  {
+   "text": "And northern fur seals do the same in the water,",
+   "caps": "And *northern | *fur seals | do the *same | in the *water"
+  },
+  {
+   "text": "and they can go without REM sleep for days or weeks.",
+   "caps": "and they can | go *without | *REM sleep | for *days | or *weeks"
+  },
+  {
+   "text": "Then there's the male pectoral sandpiper, which can be active up to ninety-five percent of the time,",
+   "caps": "Then there's | the *male | *pectoral sandpiper | which can be *active | up to | *ninety-five percent | of the time"
+  },
+  {
+   "text": "during the three week mating period.",
+   "caps": "during the | *three week | *mating period"
+  },
+  {
+   "text": "And the males that slept the least ended up fathering the most young.",
+   "caps": "And the *males | that *slept | the *least | ended up | *fathering | the *most young"
+  },
+  {
+   "text": "So which of these would you trade sleep with?",
+   "caps": "So *which | of these | would *you | *trade sleep | with"
+  }
+ ]
+}
