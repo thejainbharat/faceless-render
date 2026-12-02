@@ -1,0 +1,18 @@
+{
+ "name": "great-whites-flee-orcas-3",
+ "tag": "prep-great-whites-flee-orcas-3-1202-201558",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

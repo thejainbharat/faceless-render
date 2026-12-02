@@ -1,0 +1,58 @@
+{
+ "title": "Great whites flee orcas chapter 3: The sharks with no livers",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Scientific Reports, Jorgensen et al 2019",
+  "Monterey Bay Aquarium via ScienceDaily",
+  "Scientific American",
+  "National Geographic",
+  "Natural History Museum"
+ ],
+ "lines": [
+  {
+   "text": "About a hundred kilometers east of Cape Town there's a town called Gansbaai, which was a world renowned place to spot great whites and a tourist hotspot.",
+   "caps": "About a hundred | kilometers east of | Cape Town there's a | town called Gansbaai, | which was a world | renowned place to spot | great whites and a | tourist hotspot."
+  },
+  {
+   "text": "Then in 2017, great whites started washing up on the beaches near there, and in at least five of them the liver was missing.",
+   "caps": "Then in 2017, great | whites started washing | up on the beaches near | there, and in at least | five of them the liver | was missing."
+  },
+  {
+   "text": "The wounds were distinctive, and scientists traced them to the same pair of orcas.",
+   "caps": "The wounds were | distinctive, and | scientists traced them | to the same pair of | orcas."
+  },
+  {
+   "text": "They're known as Port and Starboard, because their dorsal fins are collapsed, one flopping to the left and one to the right, which makes them easy to tell apart.",
+   "caps": "They're known as Port | and Starboard, because | their dorsal fins are | collapsed, one | flopping to the left | and one to the right, | which makes them easy | to tell apart."
+  },
+  {
+   "text": "Researchers think the pair have been taking livers from sharks since at least 2015.",
+   "caps": "Researchers think the | pair have been taking | livers from sharks | since at least 2015."
+  },
+  {
+   "text": "Scientists believe the orcas open the shark up between the pectoral fins, which is right where the liver starts.",
+   "caps": "Scientists believe the | orcas open the shark | up between the | pectoral fins, which | is right where the | liver starts."
+  },
+  {
+   "text": "And the liver is rich in fats and oils, which is why researchers think the orcas are targeting the sharks for it.",
+   "caps": "And the liver is rich | in fats and oils, | which is why | researchers think the | orcas are targeting | the sharks for it."
+  },
+  {
+   "text": "Then the sharks started to disappear. A study in 2022, using years of sightings and tagging data, showed that great whites have been avoiding parts of that coast, territory they had dominated for years.",
+   "caps": "Then the sharks | started to disappear. | A study in 2022, using | years of sightings and | tagging data, showed | that great whites have | been avoiding parts of | that coast, territory | they had dominated for | years."
+  },
+  {
+   "text": "So it looks like the same pattern as the island in California, except here the sharks washed up on the beach.",
+   "caps": "So it looks like the | same pattern as the | island in California, | except here the sharks | washed up on the | beach."
+  },
+  {
+   "text": "But for years nobody had actually seen how the orcas do it, until somebody with a drone happened to be in the right place.",
+   "caps": "But for years nobody | had actually seen how | the orcas do it, until | somebody with a drone | happened to be in the | right place."
+  }
+ ]
+}
