@@ -1,0 +1,18 @@
+{
+ "name": "tiny-animals-bully-giants",
+ "tag": "prep-tiny-animals-bully-giants-1202-190230",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
