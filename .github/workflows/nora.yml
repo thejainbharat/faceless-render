@@ -1,0 +1,97 @@
+name: nora
+# Makes one narration in Nora's voice (OmniVoice clone + Whisper word check) on GitHub's CPU machines.
+# Starts when cloud-render/nora-voice.sh pushes a nora/<stamp> branch.
+# plan: check paras.json, split paragraphs across machines -> voice: one machine per group, all at once ->
+# join: glue the takes in order into nora-final.wav + word times + report, all delivered as release files.
+# Reads the caches that nora-warm.yml saves on main (never saves caches itself). The voice files travel
+# encrypted (nora/nora-voice.tar.enc) and are unlocked with the NORA_VOICE_KEY secret inside the job only.
+on:
+  push:
+    branches: ['nora/**']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      tag: ${{ steps.plan.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        name: Check the paragraphs and split them across machines
+        run: python3 nora/plan.py >> "$GITHUB_OUTPUT"
+      - name: Make the place the takes are delivered to
+        run: gh release view "${{ steps.plan.outputs.tag }}" >/dev/null 2>&1 || gh release create "${{ steps.plan.outputs.tag }}" --target "$GITHUB_SHA" --prerelease --title "${{ steps.plan.outputs.tag }}" --notes "nora voice job"
+  voice:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.matrix) }}
+    env:
+      HF_HOME: /home/runner/nora-hf
+    steps:
+      - uses: actions/checkout@v4
+      - id: py
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: venv
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/nora-venv
+          key: nora-venv-${{ steps.py.outputs.python-version }}-v1  # bump in nora-warm.yml too when requirements change
+      - name: Python libraries (slow, only when the cache from main is missing)
+        if: steps.venv.outputs.cache-hit != 'true'
+        run: python -m venv ~/nora-venv && ~/nora-venv/bin/pip install -q -r nora/requirements.txt
+      - id: models
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/nora-hf
+          key: nora-models-v1
+      - name: Unlock the voice
+        env:
+          NORA_VOICE_KEY: ${{ secrets.NORA_VOICE_KEY }}
+        run: |
+          [ -n "$NORA_VOICE_KEY" ] || { echo "The NORA_VOICE_KEY secret is missing on this repo"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/nora"
+          if ! openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -pass env:NORA_VOICE_KEY -in nora/nora-voice.tar.enc | tar -xz -C "$RUNNER_TEMP/nora"; then
+            # fingerprints only (first 8 hex of a sha256), never the key itself
+            echo "Could not unlock the voice: key length ${#NORA_VOICE_KEY}, key fingerprint $(printf %s "$NORA_VOICE_KEY" | sha256sum | cut -c1-8), file fingerprint $(sha256sum < nora/nora-voice.tar.enc | cut -c1-8)"
+            exit 1
+          fi
+      - name: Voice ${{ matrix.part.ids }}
+        env:
+          NORA_PROMPT: ${{ runner.temp }}/nora/voice_female21.pt
+          HF_HUB_OFFLINE: ${{ steps.models.outputs.cache-hit == 'true' && '1' || '0' }}
+        run: ~/nora-venv/bin/python nora/gen.py "${{ matrix.part.ids }}"
+      - name: Hand the takes over
+        if: always()
+        run: |
+          rm -rf "$RUNNER_TEMP/nora"
+          compgen -G "out/*" >/dev/null || { echo "no takes were made"; exit 1; }
+          for t in 1 2 3; do gh release upload "${{ needs.plan.outputs.tag }}" out/* --clobber && exit 0; sleep $((t * 5)); done
+          exit 1
+  join:
+    needs: [plan, voice]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TAG: ${{ needs.plan.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the paragraphs in order
+        run: |
+          mkdir -p takes final
+          gh release download "$TAG" -D takes -p '*.wav' -p '*.json' || echo "no takes came back"
+          python3 nora/join.py takes final
+          cd final && for f in nora.wav words.json report.json report.txt; do [ -e "$f" ] && mv "$f" "nora-final.$f"; done
+          for t in 1 2 3; do gh release upload "$TAG" nora-final.* --clobber && exit 0; sleep $((t * 5)); done
+          exit 1
