@@ -1,0 +1,50 @@
+{
+  "title": "Bowhead whale harpoon age chapter 3: The Eye",
+  "voice": "am_michael",
+  "speed": 0.85,
+  "lead": 0.25,
+  "outro": 1.0,
+  "gap": 1.0,
+  "music": "bed",
+  "sources": [
+    "Mongabay, 12 June 2007, 'Harpoon proves whale is 115 to 130 years old'",
+    "NBC News, 'Harpoon proves whale is 115 to 130 years old' (wbna19195624)",
+    "North Slope Borough, Department of Wildlife Management, bowhead age estimation",
+    "Alaska Science Forum, 'Bowhead whales may be the world's oldest mammals'",
+    "AnAge database (genomics.senescence.info), Balaena mysticetus",
+    "Science News, 'Study ranks Greenland shark longest-lived vertebrate'",
+    "National Geographic, Greenland sharks and age"
+  ],
+  "lines": [
+    {
+      "text": "It was the eye."
+    },
+    {
+      "text": "The lens has an inner core, and that core is used in a method called aspartic acid racemization."
+    },
+    {
+      "text": "The idea is to study how the levels of a building block called aspartic acid change over time."
+    },
+    {
+      "text": "So the lens works as a kind of clock that has been running inside the animal."
+    },
+    {
+      "text": "A scientist named Jeffrey Bada used this method on the eyes and teeth of bowhead whales."
+    },
+    {
+      "text": "The database that lists the results calls it an indirect method, so the number is an estimate and not a count."
+    },
+    {
+      "text": "And when the numbers came back, they were huge."
+    },
+    {
+      "text": "At least one eye lens sample was found to be over two hundred years old."
+    },
+    {
+      "text": "So now the question was whether anybody could believe it."
+    },
+    {
+      "text": "Because the old estimate was fifty or sixty years, and over two hundred is somewhere around four times that."
+    }
+  ]
+}

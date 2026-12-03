@@ -1,0 +1,67 @@
+{
+ "duration": 65.942,
+ "voice": "am_michael",
+ "speed": 0.85,
+ "lines": [
+  {
+   "i": 0,
+   "text": "It was the eye.",
+   "start": 0.25,
+   "end": 1.448
+  },
+  {
+   "i": 1,
+   "text": "The lens has an inner core, and that core is used in a method called aspartic acid racemization.",
+   "start": 2.448,
+   "end": 9.642
+  },
+  {
+   "i": 2,
+   "text": "The idea is to study how the levels of a building block called aspartic acid change over time.",
+   "start": 10.642,
+   "end": 18.133
+  },
+  {
+   "i": 3,
+   "text": "So the lens works as a kind of clock that has been running inside the animal.",
+   "start": 19.133,
+   "end": 24.284
+  },
+  {
+   "i": 4,
+   "text": "A scientist named Jeffrey Bada used this method on the eyes and teeth of bowhead whales.",
+   "start": 25.284,
+   "end": 31.993
+  },
+  {
+   "i": 5,
+   "text": "The database that lists the results calls it an indirect method, so the number is an estimate and not a count.",
+   "start": 32.993,
+   "end": 40.597
+  },
+  {
+   "i": 6,
+   "text": "And when the numbers came back, they were huge.",
+   "start": 41.597,
+   "end": 44.282
+  },
+  {
+   "i": 7,
+   "text": "At least one eye lens sample was found to be over two hundred years old.",
+   "start": 45.282,
+   "end": 50.41
+  },
+  {
+   "i": 8,
+   "text": "So now the question was whether anybody could believe it.",
+   "start": 51.41,
+   "end": 55.377
+  },
+  {
+   "i": 9,
+   "text": "Because the old estimate was fifty or sixty years, and over two hundred is somewhere around four times that.",
+   "start": 56.377,
+   "end": 63.942
+  }
+ ]
+}
