@@ -1,0 +1,17 @@
+{
+ "name": "pigs-sank-seafloor-2",
+ "tag": "prep-pigs-sank-seafloor-2-1204-193915",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,2.5,5.5,11.8,17.0,19.6,21.5,24.8,29.6,31.5,35.5,38.8,41.5,45.8,48.5,50.6,53.4",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

@@ -1,0 +1,67 @@
+{
+ "duration": 54.09,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The pigs did not just get dropped over the side of a boat and forgotten.",
+   "start": 0.25,
+   "end": 4.274
+  },
+  {
+   "i": 1,
+   "text": "A remotely operated submersible carried each one down and set it in front of the camera.",
+   "start": 4.574,
+   "end": 9.919
+  },
+  {
+   "i": 2,
+   "text": "Next to it, sensors were measuring the water, and they logged oxygen, temperature, pressure and salinity every single minute.",
+   "start": 10.219,
+   "end": 17.995
+  },
+  {
+   "i": 3,
+   "text": "Hold on to that oxygen number, because it comes back.",
+   "start": 18.295,
+   "end": 21.589
+  },
+  {
+   "i": 4,
+   "text": "Saanich Inlet is low in oxygen for much of the year.",
+   "start": 21.889,
+   "end": 25.318
+  },
+  {
+   "i": 5,
+   "text": "It only gets a fresh supply once a year, in the fall.",
+   "start": 25.618,
+   "end": 28.813
+  },
+  {
+   "i": 6,
+   "text": "Each pig went down in late summer or early fall, and the inlet is low in oxygen for much of the year.",
+   "start": 29.113,
+   "end": 35.809
+  },
+  {
+   "i": 7,
+   "text": "The first pig was being watched in August of 2006, and the other two came a year and then two years later.",
+   "start": 36.109,
+   "end": 43.471
+  },
+  {
+   "i": 8,
+   "text": "And you would think a dead pig at the bottom of the sea would be a feast that everything shows up for at once.",
+   "start": 43.771,
+   "end": 49.789
+  },
+  {
+   "i": 9,
+   "text": "Well, something does show up first, and it is not a shark.",
+   "start": 50.089,
+   "end": 53.29
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "title": "Pigs on the seafloor chapter 2: Cable, Camera, Sensors",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Anderson GS and Bell LS (2014) 'Deep Coastal Marine Taphonomy: Investigation into Carcass Decomposition in the Saanich Inlet, British Columbia Using a Baited Camera', PLoS ONE, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0110710 : three pig carcasses at 95 to 99 m under a remotely controlled VENUS camera; squat lobsters within minutes; shark bite day 2 on carcass 1; carcass 3 intact to about day 92 in anoxic water; large crustaceans by day 106.",
+  "Simon Fraser University news, 23 Oct 2014, 'Bodies at sea: ocean oxygen levels may impact scavenger response', https://www.sfu.ca/fass/news/2014/10/bodies-at-sea-_-ocean-oxygen-levels-may-impact-scavenger-respons.html : criminologists Gail Anderson and Lynne Bell; VENUS; sensors every minute; camera controlled from a conference in Mexico.",
+  "ScienceDaily, 23 Oct 2014, https://sciencedaily.com/releases/2014/10/141023155026.htm : two carcasses skeletons within about a month; third intact for months; low oxygen kept out shrimp and Dungeness crab.",
+  "National Geographic (Riley Black), 29 Oct 2014 : squat lobsters, three-spot shrimp and Dungeness crabs; sixgill shark took a chunk; carcass 3 almost undisturbed until oxygen was refreshed."
+ ],
+ "lines": [
+  {
+   "text": "The pigs did not just get dropped over the side of a boat and forgotten.",
+   "caps": "The pigs did not just | get dropped over the | side of a boat and | forgotten."
+  },
+  {
+   "text": "A remotely operated submersible carried each one down and set it in front of the camera.",
+   "caps": "A remotely operated | submersible carried | each one down and set | it in front of the | camera."
+  },
+  {
+   "text": "Next to it, sensors were measuring the water, and they logged oxygen, temperature, pressure and salinity every single minute.",
+   "caps": "Next to it, sensors | were measuring the | water, and they logged | oxygen, temperature, | pressure and salinity | every single minute."
+  },
+  {
+   "text": "Hold on to that oxygen number, because it comes back.",
+   "caps": "Hold on to that oxygen | number, because it | comes back."
+  },
+  {
+   "text": "Saanich Inlet is low in oxygen for much of the year.",
+   "caps": "Saanich Inlet is low | in oxygen for much of | the year."
+  },
+  {
+   "text": "It only gets a fresh supply once a year, in the fall.",
+   "caps": "It only gets a fresh | supply once a year, in | the fall."
+  },
+  {
+   "text": "Each pig went down in late summer or early fall, and the inlet is low in oxygen for much of the year.",
+   "caps": "Each pig went down in | late summer or early | fall, and the inlet is | low in oxygen for much | of the year."
+  },
+  {
+   "text": "The first pig was being watched in August of 2006, and the other two came a year and then two years later.",
+   "caps": "The first pig was | being watched in | August of 2006, and | the other two came a | year and then two | years later."
+  },
+  {
+   "text": "And you would think a dead pig at the bottom of the sea would be a feast that everything shows up for at once.",
+   "caps": "And you would think a | dead pig at the bottom | of the sea would be a | feast that everything | shows up for at once."
+  },
+  {
+   "text": "Well, something does show up first, and it is not a shark.",
+   "caps": "Well, something does | show up first, and it | is not a shark."
+  }
+ ]
+}
