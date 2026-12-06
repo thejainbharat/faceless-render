@@ -1,0 +1,55 @@
+{
+ "duration": 81.733,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In 1872 a man named H. H. Travers collected a lower jaw with two tusk teeth on Pitt Island, which is part of the Chatham Islands.",
+   "start": 0.25,
+   "end": 11.659
+  },
+  {
+   "i": 1,
+   "text": "James Hector looked at it and described it as an unusual jaw, and that jaw became the first record of this whale anywhere.",
+   "start": 11.959,
+   "end": 20.172
+  },
+  {
+   "i": 2,
+   "text": "Then nothing for decades, until 1950, when part of a skull turned up on White Island in New Zealand.",
+   "start": 20.472,
+   "end": 28.147
+  },
+  {
+   "i": 3,
+   "text": "And in 1986 another partial skull was found on Robinson Crusoe Island, which is all the way over in Chile.",
+   "start": 28.447,
+   "end": 36.958
+  },
+  {
+   "i": 4,
+   "text": "So by the end of the twentieth century the whole species was known from three partial skulls, found on two sides of the South Pacific, and nobody knew they belonged together.",
+   "start": 37.258,
+   "end": 48.222
+  },
+  {
+   "i": 5,
+   "text": "That only got settled in 2002, when scientists drilled three small holes in those old teeth, pulled out enough genetic material, and DNA analysis showed that all three bone fragments came from one species.",
+   "start": 48.522,
+   "end": 63.48
+  },
+  {
+   "i": 6,
+   "text": "Which is a strange place to be, because now scientists knew an animal existed, but a skull can't tell you what the animal looked like or how it lived.",
+   "start": 63.78,
+   "end": 73.523
+  },
+  {
+   "i": 7,
+   "text": "All they could do was wait and hope the ocean gave them something more, and in December 2010 it did.",
+   "start": 73.823,
+   "end": 80.933
+  }
+ ]
+}
