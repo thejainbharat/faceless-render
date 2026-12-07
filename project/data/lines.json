@@ -1,0 +1,37 @@
+{
+ "duration": 48.382,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "So where does that leave the Tully monster?",
+   "start": 0.25,
+   "end": 2.405
+  },
+  {
+   "i": 1,
+   "text": "In 1989 Illinois made it the state fossil, so the official fossil of Illinois is an animal nobody can place on the tree of life.",
+   "start": 2.705,
+   "end": 12.84
+  },
+  {
+   "i": 2,
+   "text": "Every time one team has sounded sure, another team has found a reason to doubt it, and the Tokyo team says the next step is to work out what group of organisms it does belong to.",
+   "start": 13.14,
+   "end": 24.458
+  },
+  {
+   "i": 3,
+   "text": "What you can say for sure is how it looked, about a foot long, with eyes on a bar and a claw on a snout, and everything beyond that is still being argued.",
+   "start": 24.758,
+   "end": 34.573
+  },
+  {
+   "i": 4,
+   "text": "So if it was a vertebrate, you're looking at a strange relative of the lamprey, and if it wasn't, you're looking at something so different that we may not have a good name for it yet, and which of those do you think it is?",
+   "start": 34.873,
+   "end": 47.582
+  }
+ ]
+}

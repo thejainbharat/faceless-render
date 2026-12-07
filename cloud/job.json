@@ -1,0 +1,17 @@
+{
+ "name": "tully-monster-mystery-6",
+ "tag": "prep-tully-monster-mystery-6-1207-191319",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.3,3.5,42.6,47.0",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
