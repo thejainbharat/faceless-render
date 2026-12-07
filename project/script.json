@@ -1,0 +1,53 @@
+{
+ "title": "5 Animal Groups That Fight Like Gangs. #1 Split in Two",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.2,
+ "outro": 0.35,
+ "gap": 0.1,
+ "music": "bed",
+ "sources": [
+  "University of Arizona news, 'Wild chimpanzees demonstrate rare instance of division and collective violence' (Sandel et al., Science 2026): cohesive for two decades, polarization in 2015, permanent fission by 2018 into western and central groups with separate territories, adult males that may have served as bridges died one year earlier, seven attacks on adult males and 17 on infants 2018 to 2024, such splits about once every 500 years",
+  "Scientific American, 'Two hundred chimpanzees are embroiled in a civil war': about 200 individuals, one community for decades, western adults killed seven males and 17 infants of the central group 2018 to 2024, splits about every 500 years",
+  "National Geographic, 'chimpanzee war conflict animal societies': about 200 individuals together at least 20 years, Basie killed in 2019, his killers were chimps he grew up with, scientists call it a civil war",
+  "Int. J. Primatology 2021 (PMC8277110): permanent fission at Ngogo, Kibale National Park, Uganda; a high ranking male who groomed regularly with western males was killed"
+ ],
+ "lines": [
+  {
+   "text": "About two hundred chimpanzees lived as one community for around twenty years, and then they split in two and started killing each other.",
+   "caps": "About two hundred | *chimpanzees | lived as *one | community | for around | twenty years | and then they *split | in two | and started | *killing | each other"
+  },
+  {
+   "text": "It happened at Ngogo in Uganda, where researchers had watched them share one territory for decades.",
+   "caps": "It happened | at *Ngogo | in *Uganda | where researchers | had watched them | share | one *territory | for *decades"
+  },
+  {
+   "text": "Then in 2015 two clusters inside it started avoiding each other, and by 2018 the split was complete, with two groups and two territories.",
+   "caps": "Then in *2015 | two *clusters | inside it | started *avoiding | each other | and by *2018 | the split | was *complete | with two groups | and two *territories"
+  },
+  {
+   "text": "It came one year after several adult males died, and scientists think they may have been bridges between the clusters.",
+   "caps": "It came | one year after | several *adult males | *died | and scientists think | they may have been | *bridges | between the clusters"
+  },
+  {
+   "text": "After that the western group started attacking the central group.",
+   "caps": "After that | the *western group | started *attacking | the *central group"
+  },
+  {
+   "text": "Between 2018 and 2024 researchers recorded seven adult males and seventeen infants killed.",
+   "caps": "Between *2018 | and 2024 | researchers *recorded | seven *adult males | and *seventeen | infants *killed"
+  },
+  {
+   "text": "One of them, in 2019, was a high ranking male who used to groom with the western males, and National Geographic reports that his killers were chimps he grew up with.",
+   "caps": "One of them | in *2019 | a high ranking *male | who used to | *groom | with the western males | and *National Geographic | reports that | his *killers | were chimps | he *grew up with"
+  },
+  {
+   "text": "Scientists estimate that a split like this happens in chimpanzees only about once every five hundred years.",
+   "caps": "Scientists estimate | that a *split | like this happens | in chimpanzees | only about once | every *five hundred | years"
+  },
+  {
+   "text": "Some scientists call it a civil war, so was it that, or just a gang fight?",
+   "caps": "Some scientists | call it a *civil war | so was it that | or just | a *gang fight?"
+  }
+ ]
+}
