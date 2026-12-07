@@ -1,0 +1,40 @@
+{
+  "title": "Tully monster chapter 6: Still unsolved",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Yale News 2016, 'Solving the mystery of the Tully monster' (about 300 million years ago, about a foot long, McCoy team: vertebrate related to lampreys)",
+    "Penn Today 2017, 'Penn-led group says Tully monster mystery remains unsolved' (Sallan et al. in Palaeontology: both 2016 claims flawed, still an open question)",
+    "National Geographic 2016, Tully monster is a vertebrate (more than a thousand fossils; trunk-like snout with a claw-like mouth; eyes on a rigid bar)",
+    "Wikipedia, 'Tully monster' (state fossil of Illinois 1989; up to eight small sharp teeth; 2016, 2017, 2020 and 2023 studies)",
+    "Illinois State Museum, 'State fossil: Tully monster' (designated 1989; scientists do not know what other animals it is related to)",
+    "UW Milwaukee and Phys.org 2020 (McCoy and Wiemann, Raman spectroscopy: fossil proteins, no chitin; more work required)",
+    "University of Tokyo press release and EurekAlert 2023 (Mikami et al., more than 150 Tully monsters, vertebrate hypothesis untenable; could be a nonvertebrate chordate or a protostome; next step is to determine what group it belongs to)"
+  ],
+  "lines": [
+    {
+      "text": "So where does that leave the Tully monster?",
+      "caps": "So where | does that | leave the | *Tully monster"
+    },
+    {
+      "text": "In 1989 Illinois made it the state fossil, so the official fossil of Illinois is an animal nobody can place on the tree of life.",
+      "caps": "In *1989 | Illinois | made it | the *state fossil | so the | official fossil | of Illinois | is an animal | nobody | can *place | on the | *tree of life"
+    },
+    {
+      "text": "Every time one team has sounded sure, another team has found a reason to doubt it, and the Tokyo team says the next step is to work out what group of organisms it does belong to.",
+      "caps": "Every time | one team | has sounded *sure | another team | has found | a *reason | to doubt it | and the | *Tokyo team | says the | next step | is to work out | what *group | of organisms | it does | belong to"
+    },
+    {
+      "text": "What you can say for sure is how it looked, about a foot long, with eyes on a bar and a claw on a snout, and everything beyond that is still being argued.",
+      "caps": "What you | can say | for *sure | is how | it *looked | about a | *foot long | with *eyes | on a bar | and a *claw | on a snout | and everything | beyond that | is still | being *argued"
+    },
+    {
+      "text": "So if it was a vertebrate, you're looking at a strange relative of the lamprey, and if it wasn't, you're looking at something so different that we may not have a good name for it yet, and which of those do you think it is?",
+      "caps": "So if it | was a *vertebrate | you're looking | at a strange | *relative | of the lamprey | and if | it wasn't | you're looking | at something | so *different | that we may not | have a good name | for it yet | and *which | of those | do you | think it is"
+    }
+  ]
+}
