@@ -1,0 +1,17 @@
+{
+ "name": "animal-gangs-five",
+ "tag": "prep-animal-gangs-five-1207-193603",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "4,36,44,58",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
