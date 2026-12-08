@@ -1,0 +1,17 @@
+{
+ "name": "tarantula-hawk-alive",
+ "tag": "prep-tarantula-hawk-alive-1208-184954",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,1.5,4.0,9.0",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

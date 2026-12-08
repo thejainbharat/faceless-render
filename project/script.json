@@ -1,0 +1,53 @@
+{
+ "title": "A Tarantula's Worst Enemy Is Not Another Spider",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.24,
+ "music": "bed",
+ "sources": [
+  "National Park Service, Tarantula Hawk Wasp (nps.gov/para): female injects venom that paralyses the spider, drags it into a burrow, lays a single egg on it, seals the burrow and flies off with the spider still alive",
+  "Discover Wildlife, Tarantula hawk wasp guide: needs it alive for its larva; about three weeks, five growth stages; spider only dies once vital organs are eaten, which the larva leaves until last",
+  "Missouri Department of Conservation, Spider wasps: larva chews on the spider's body to grow and generally avoids the vital organs until almost fully grown, which keeps the spider alive and fresh",
+  "Wikipedia, Tarantula hawk: female stings the tarantula between the legs, paralysing it, and drags it to a specially prepared burrow"
+ ],
+ "lines": [
+  {
+   "text": "How can a spider be eaten for about three weeks and still be alive for almost all of it?",
+   "caps": "How can | a *spider | be *eaten | for about | three *weeks | and still be | *alive | for almost | all of it"
+  },
+  {
+   "text": "A tarantula hawk is a wasp, and the female stings a tarantula between the legs.",
+   "caps": "A tarantula | *hawk | is a *wasp | and the female | *stings | a tarantula | between | the *legs"
+  },
+  {
+   "text": "The venom paralyses it but doesn't kill it, because the larva needs it alive to feed on.",
+   "caps": "The *venom | paralyses it | but doesn't | *kill it | because the larva | needs it *alive | to feed on"
+  },
+  {
+   "text": "So she drags it down into a burrow she prepared, and lays a single egg on it.",
+   "caps": "So she *drags it | down into | a *burrow | she prepared | and lays | a single *egg | on it"
+  },
+  {
+   "text": "Then she seals the burrow and flies off, and the spider is left down there paralysed.",
+   "caps": "Then she | *seals | the burrow | and *flies off | and the spider | is left down there | *paralysed"
+  },
+  {
+   "text": "When the egg hatches, the larva chews on the spider's body to grow, but it generally avoids the vital organs until it's almost fully grown, which keeps the spider alive and fresh.",
+   "caps": "When the | egg *hatches | the *larva | chews on | the spider's body | to *grow | but it generally | *avoids | the vital organs | until it's | almost *fully grown | which keeps | the spider | *alive | and fresh"
+  },
+  {
+   "text": "It goes through five growth stages over about three weeks, eating its host bit by bit.",
+   "caps": "It goes through | *five | growth stages | over about | three *weeks | eating its host | *bit by bit"
+  },
+  {
+   "text": "And the spider only dies once the larva reaches its vital organs, which it leaves until last.",
+   "caps": "And the spider | only *dies | once the larva | reaches | its *vital organs | which it | leaves until *last"
+  },
+  {
+   "text": "So would you have guessed a tarantula could stay alive that long while being eaten?",
+   "caps": "So would you | have *guessed | a *tarantula | could stay *alive | that long | while being | *eaten"
+  }
+ ]
+}

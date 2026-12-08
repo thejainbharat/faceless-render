@@ -1,0 +1,61 @@
+{
+ "duration": 57.168,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How can a spider be eaten for about three weeks and still be alive for almost all of it?",
+   "start": 0.3,
+   "end": 5.432
+  },
+  {
+   "i": 1,
+   "text": "A tarantula hawk is a wasp, and the female stings a tarantula between the legs.",
+   "start": 5.672,
+   "end": 10.85
+  },
+  {
+   "i": 2,
+   "text": "The venom paralyses it but doesn't kill it, because the larva needs it alive to feed on.",
+   "start": 11.09,
+   "end": 16.386
+  },
+  {
+   "i": 3,
+   "text": "So she drags it down into a burrow she prepared, and lays a single egg on it.",
+   "start": 16.626,
+   "end": 21.408
+  },
+  {
+   "i": 4,
+   "text": "Then she seals the burrow and flies off, and the spider is left down there paralysed.",
+   "start": 21.648,
+   "end": 27.097
+  },
+  {
+   "i": 5,
+   "text": "When the egg hatches, the larva chews on the spider's body to grow, but it generally avoids the vital organs until it's almost fully grown, which keeps the spider alive and fresh.",
+   "start": 27.337,
+   "end": 39.347
+  },
+  {
+   "i": 6,
+   "text": "It goes through five growth stages over about three weeks, eating its host bit by bit.",
+   "start": 39.587,
+   "end": 45.021
+  },
+  {
+   "i": 7,
+   "text": "And the spider only dies once the larva reaches its vital organs, which it leaves until last.",
+   "start": 45.261,
+   "end": 51.412
+  },
+  {
+   "i": 8,
+   "text": "So would you have guessed a tarantula could stay alive that long while being eaten?",
+   "start": 51.652,
+   "end": 56.328
+  }
+ ]
+}
