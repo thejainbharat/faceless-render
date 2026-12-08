@@ -1,0 +1,55 @@
+{
+ "duration": 57.737,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why would engineers save the Leaning Tower of Pisa by digging the ground out from under it?",
+   "start": 0.3,
+   "end": 5.639
+  },
+  {
+   "i": 1,
+   "text": "It has leaned since they started building it in 1173, because it sits on soft ground that could not hold up its weight.",
+   "start": 5.879,
+   "end": 14.677
+  },
+  {
+   "i": 2,
+   "text": "By 1990 it was so bad that the city closed it to visitors.",
+   "start": 14.917,
+   "end": 19.643
+  },
+  {
+   "i": 3,
+   "text": "But the committee chose something that sounds backwards and decided to remove small amounts of soil from beneath the north side of the foundation.",
+   "start": 19.883,
+   "end": 28.456
+  },
+  {
+   "i": 4,
+   "text": "They used a special drill about twenty centimeters wide, which goes down into that very soft soil, and each time they took out around twenty liters.",
+   "start": 28.696,
+   "end": 38.216
+  },
+  {
+   "i": 5,
+   "text": "And slowly the tower settled back, by about forty centimeters, which put it at the lean it had almost two centuries earlier.",
+   "start": 38.456,
+   "end": 46.326
+  },
+  {
+   "i": 6,
+   "text": "But it still leans, and the engineer in charge said he does not expect it to ever be completely straight.",
+   "start": 46.566,
+   "end": 52.552
+  },
+  {
+   "i": 7,
+   "text": "So did they fix the tower, or did they just teach it to lean a bit less?",
+   "start": 52.792,
+   "end": 56.897
+  }
+ ]
+}

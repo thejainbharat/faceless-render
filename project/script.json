@@ -1,0 +1,49 @@
+{
+ "title": "They Dug Under Pisa's Tower to Save It",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.24,
+ "music": "bed",
+ "sources": [
+  "Wikipedia, Leaning Tower of Pisa: soft ground, closed 7 Jan 1990, soil extraction reduced the tilt",
+  "NOVA (PBS) Pisa, Burland: 200 mm drill under the north side foundations, 15 to 20 liters of soil each time",
+  "Scientific American, Leaning tower of Pisa corrects itself a little: built 1173 on spongy ground, straightened 40 cm, Burland does not expect it ever completely straight",
+  "Soils and Foundations 43(5): controlled removal of small volumes of soil from beneath the north side"
+ ],
+ "lines": [
+  {
+   "text": "Why would engineers save the Leaning Tower of Pisa by digging the ground out from under it?",
+   "caps": "Why would | *engineers | save the | *Leaning Tower | of Pisa | by *digging | the ground | out from | under it"
+  },
+  {
+   "text": "It has leaned since they started building it in 1173, because it sits on soft ground that could not hold up its weight.",
+   "caps": "It has *leaned | since they | started *building | it in *1173 | because it sits | on *soft ground | that could not | hold up | its *weight"
+  },
+  {
+   "text": "By 1990 it was so bad that the city closed it to visitors.",
+   "caps": "By *1990 | it was | so *bad | that the city | *closed it | to visitors"
+  },
+  {
+   "text": "But the committee chose something that sounds backwards and decided to remove small amounts of soil from beneath the north side of the foundation.",
+   "caps": "But the | *committee | chose something | that sounds | *backwards | and decided | to *remove | small amounts | of *soil | from beneath | the *north side | of the | *foundation"
+  },
+  {
+   "text": "They used a special drill about twenty centimeters wide, which goes down into that very soft soil, and each time they took out around twenty liters.",
+   "caps": "They used | a special *drill | about twenty | *centimeters wide | which goes | *down into | that very | *soft soil | and each time | they took out | around twenty *liters"
+  },
+  {
+   "text": "And slowly the tower settled back, by about forty centimeters, which put it at the lean it had almost two centuries earlier.",
+   "caps": "And *slowly | the tower | *settled back | by about | *forty centimeters | which put it | at the lean | it had almost | two *centuries | earlier"
+  },
+  {
+   "text": "But it still leans, and the engineer in charge said he does not expect it to ever be completely straight.",
+   "caps": "But it | *still leans | and the *engineer | in charge | said he | does not expect | it to ever be | *completely straight"
+  },
+  {
+   "text": "So did they fix the tower, or did they just teach it to lean a bit less?",
+   "caps": "So did they | *fix the tower | or did they | just *teach it | to lean | a bit *less"
+  }
+ ]
+}
