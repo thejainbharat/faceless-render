@@ -1,0 +1,18 @@
+{
+ "name": "immortal-jellyfish-5",
+ "tag": "prep-immortal-jellyfish-5-1208-191520",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

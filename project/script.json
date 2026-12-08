@@ -1,0 +1,54 @@
+{
+  "title": "Immortal jellyfish chapter 5: Not so fast",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Miglietta, PNAS 2023 letter (pmc.ncbi.nlm.nih.gov/articles/PMC10089194)",
+    "Pascual-Torner et al., PNAS 2022 (ui.adsabs.harvard.edu/abs/2022PNAS..11918763P)",
+    "phys.org 2022 coverage of the Spanish genome study",
+    "Natural History Museum, immortal jellyfish page",
+    "Wikipedia, Turritopsis dohrnii"
+  ],
+  "lines": [
+    {
+      "text": "A bit later, in the journal PNAS, a scientist named Maria Pia Miglietta from Texas A and M University published a letter pushing back.",
+      "caps": "A bit *later | in the *journal | PNAS a *scientist | *named Maria Pia | *Miglietta from Texas | A and M | *University published a | letter *pushing back"
+    },
+    {
+      "text": "Her point was that the claim that the relative can't regenerate as an adult is incorrect, because studies from Japan say it can rejuvenate both before and after reproduction, just at a lower rate.",
+      "caps": "Her *point was | that the *claim | that the *relative | can't *regenerate as | an *adult is | *incorrect because studies | from *Japan say | it can *rejuvenate | both *before and | after *reproduction just | at a *lower | rate"
+    },
+    {
+      "text": "And if that's true, she argued, then comparing those two genomes cannot identify the keys to rejuvenation.",
+      "caps": "And if *that's | true she *argued | then *comparing those | two *genomes cannot | *identify the keys | to *rejuvenation"
+    },
+    {
+      "text": "So where does that leave us?",
+      "caps": "So *where does | that *leave us"
+    },
+    {
+      "text": "Honestly, with a pretty good clue and a real argument, because the news coverage of the Spanish study said this could explain how it works, at least in theory, and another scientist says the comparison doesn't hold up.",
+      "caps": "*Honestly with a | *pretty good clue | and a real | *argument because the | news *coverage of | the *Spanish study | said this *could | *explain how it | *works at least | in *theory and | another *scientist says | the *comparison doesn't | hold up"
+    },
+    {
+      "text": "So what we can say for sure is that a four and a half millimeter jellyfish can turn an adult back into a polyp, again and again, and that nobody has fully worked out how.",
+      "caps": "So what we | can say for | sure is that | a four and | a half *millimeter | *jellyfish can turn | an *adult back | into a *polyp | *again and again | and that *nobody | has fully *worked | out how"
+    },
+    {
+      "text": "And we can say it's not truly unkillable, because out in the ocean it's still food for fish and turtles.",
+      "caps": "And we can | say it's not | truly *unkillable because | out in the | *ocean it's still | food for fish | and *turtles"
+    },
+    {
+      "text": "Which brings it back to where we started, because maybe the most interesting thing about the jellyfish that found a way to never die is how many things in the ocean are still happy to eat it.",
+      "caps": "Which *brings it | back to *where | we *started because | *maybe the most | *interesting thing about | the *jellyfish that | *found a way | to *never die | is how many | *things in the | *ocean are still | *happy to eat | it"
+    },
+    {
+      "text": "And if you're wondering whether the answer is hiding in its genes, you're in good company, because the scientists are still arguing about that too.",
+      "caps": "And if *you're | *wondering whether the | *answer is hiding | in its *genes | *you're in good | *company because the | *scientists are still | *arguing about that | too"
+    }
+  ]
+}
