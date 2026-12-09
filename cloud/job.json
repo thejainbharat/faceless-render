@@ -1,0 +1,19 @@
+{
+ "name": "dogor-puppy-1",
+ "tag": "prep-dogor-puppy-1-1209-184656",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,2.0,5.0",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

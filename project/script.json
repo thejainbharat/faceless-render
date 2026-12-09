@@ -1,0 +1,64 @@
+{
+ "title": "Dogor chapter 1: The find",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Queen Mary University of London news, 2022, 'Genomic analysis shows 18,000 year old puppy Dogor is a wolf'",
+  "Nature 2022, Bergstrom et al., 'Grey wolf genomic history reveals a dual ancestry of dogs' (72 ancient wolf genomes)",
+  "CORDIS, 'Dog or wolf? 18,000 year old puppy has scientists baffled'",
+  "Euronews, 2019, 'Meet Dogor, the 18,000 year old puppy found in Siberia'",
+  "ScienceAlert, 'Almost perfectly preserved 18,000 year old puppy found in Siberian permafrost'",
+  "Wikipedia, 'Dogor'",
+  "NASA Science for Kids and National Geographic Education, 'Permafrost'"
+ ],
+ "lines": [
+  {
+   "text": "Something came out of the Siberian permafrost in two thousand eighteen that still had its whiskers, and it was a puppy that died about eighteen thousand years ago.",
+   "caps": "Something came out of | the Siberian *permafrost | in two thousand *eighteen | that still had its *whiskers | and it was a *puppy | that died about | *eighteen thousand | years ago"
+  },
+  {
+   "text": "And for a few years after that, scientists who looked straight at its DNA could not agree on whether it was a dog or a wolf.",
+   "caps": "And for a few *years | after that | scientists who looked | straight at its *DNA | could not agree | on whether it was | a *dog or a *wolf"
+  },
+  {
+   "text": "The answer did come in the end, and it changes how you'd think about where dogs come from.",
+   "caps": "The *answer did come | in the end | and it changes | how you'd think | about where *dogs | come from"
+  },
+  {
+   "text": "Okay so, it was found in the summer of twenty eighteen, in the permafrost near Yakutsk, which is in eastern Siberia.",
+   "caps": "Okay so | it was found in the | *summer of | twenty eighteen | in the *permafrost | near *Yakutsk | which is in | *eastern Siberia"
+  },
+  {
+   "text": "The puppy was a male, and he was only about two months old when he died.",
+   "caps": "The puppy was a *male | and he was only | about *two months old | when he died"
+  },
+  {
+   "text": "And he was remarkably well preserved.",
+   "caps": "And he was | remarkably | *well preserved"
+  },
+  {
+   "text": "His whiskers and his eyelashes were still there, and his nose, and a lot of his fur was in good condition.",
+   "caps": "His *whiskers | and his *eyelashes | were still there | and his *nose | and a lot of | his *fur | was in | good condition"
+  },
+  {
+   "text": "But he actually lived near the end of the last Ice Age.",
+   "caps": "But he actually | lived near the end | of the last *Ice Age"
+  },
+  {
+   "text": "The scientists gave him a nickname, Dogor, which means friend in Yakut, the language spoken in the Sakha Republic where he was found.",
+   "caps": "The scientists | gave him a *nickname | *Dogor | which means *friend | in Yakut | the language spoken | in the *Sakha Republic | where he was found"
+  },
+  {
+   "text": "And the name is also a little joke on the English word dog, because the big question was whether that's what he even was.",
+   "caps": "And the name | is also a little *joke | on the English | word *dog | because the big *question | was whether | that's what | he even was"
+  },
+  {
+   "text": "But first, how does a two month old puppy last for eighteen thousand years without falling apart?",
+   "caps": "But *first | how does a | two month old puppy | last for | *eighteen thousand years | without | *falling apart"
+  }
+ ]
+}
