@@ -1,0 +1,6 @@
+[
+ {
+  "id": "p01",
+  "text": "Claude can sit inside your Excel sheet, trace why a number came out wrong, fix the error, and build a whole model from one plain sentence. It's called Claude for Excel, and you add it from Microsoft AppSource on Excel for the web, Windows or Mac. When a total looks off, you ask it to walk you through the number, and the answer has cell citations you can click to jump to that cell. If you've got a reference error or a divide by zero error, it finds the root cause and suggests a fix. To test a different growth rate, you say the new number, and it changes the assumption while keeping the formula links intact, so everything downstream recalculates. You can even describe a three statement model in plain words and it builds it, and it warns you before it overwrites any of your data. You do need a paid Claude plan, Pro, Max, Team or Enterprise. Comment EXCEL and I'll send you the link."
+ }
+]
