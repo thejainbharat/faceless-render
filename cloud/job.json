@@ -1,0 +1,19 @@
+{
+ "name": "deepest-fish-trench-5",
+ "tag": "prep-deepest-fish-trench-5-1210-185025",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,2.5,5,8,12,16,20,25,30,35,40,45",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

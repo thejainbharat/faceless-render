@@ -1,0 +1,52 @@
+{
+ "title": "Deepest fish trench chapter 5: Below the Fish",
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lead": 0.3,
+ "outro": 4.0,
+ "gap": 0.8,
+ "music": "bed",
+ "sources": [
+  "Natural History Museum, 'Deepest ever fish filmed', https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html : Pseudoliparis snailfish at 8,336 m, Izu-Ogasawara Trench, extremely small juvenile, 158 m deeper than the 2017 record.",
+  "NPR, 'Deepest fish ever filmed', https://www.npr.org/2023/04/05/1168051498/deepest-fish-japan-photograph",
+  "University of Western Australia, https://uwa.edu.au/news/article/2023/april/scientists-break-new-record-after-finding-worlds-deepest-fish : two fish trapped at 8,022 m, Japan Trench; Jamieson with Tokyo University of Marine Science and Technology, baited cameras.",
+  "Scientific American, https://www.scientificamerican.com/article/deepest-fish-discovered-more-than-5-miles-below-the-sea-surface/ : tadpole-shaped, translucent; August 2022; previous record Mariana Trench 2017.",
+  "Guinness World Records, deepest fish, https://www.guinnessworldrecords.com/world-records/deepest-fish",
+  "Yancey et al. 2014, PNAS, TMAO and the depth limit of fishes (see facts.md for the quoted numbers)",
+  "Full claims and quotes: /data/home/items/20261211-ffo-deepest-fish-trench/facts.md"
+ ],
+ "lines": [
+  {
+   "text": "There's one answer we can point to, and it's a small crustacean called an amphipod.",
+   "caps": "There's one answer we | can point to, and it's | a small crustacean | called an amphipod."
+  },
+  {
+   "text": "Live amphipods have been recovered from the Challenger Deep at ten thousand five hundred meters, which is a record from 1980 that's still listed today.",
+   "caps": "Live amphipods have | been recovered from | the Challenger Deep at | ten thousand five | hundred meters, which | is a record from 1980 | that's still listed | today."
+  },
+  {
+   "text": "Researchers have also described them living in swarms at or below about ten thousand meters.",
+   "caps": "Researchers have also | described them living | in swarms at or below | about ten thousand | meters."
+  },
+  {
+   "text": "So the fish seem to stop first, and a couple of thousand meters further down, little crustaceans are still going.",
+   "caps": "So the fish seem to | stop first, and a | couple of thousand | meters further down, | little crustaceans are | still going."
+  },
+  {
+   "text": "That's what the title is really asking, and the honest answer is that it changes with depth, with fish found down to about eight thousand three hundred meters, and amphipods recovered from about ten thousand five hundred.",
+   "caps": "That's what the title | is really asking, and | the honest answer is | that it changes with | depth, with fish found | down to about eight | thousand three hundred | meters, and amphipods | recovered from about | ten thousand five | hundred."
+  },
+  {
+   "text": "The film was shot in August 2022 and announced in April 2023.",
+   "caps": "The film was shot in | August 2022 and | announced in April | 2023."
+  },
+  {
+   "text": "Which leaves a question nobody can answer yet.",
+   "caps": "Which leaves a | question nobody can | answer yet."
+  },
+  {
+   "text": "If a fish does turn up deeper than eight thousand four hundred meters one day, would it mean the TMAO idea was wrong, or just that we hadn't looked in the right trench?",
+   "caps": "If a fish does turn up | deeper than eight | thousand four hundred | meters one day, would | it mean the TMAO idea | was wrong, or just | that we hadn't looked | in the right trench?"
+  }
+ ]
+}
