@@ -1,0 +1,66 @@
+name: hf-render
+# Renders HyperFrames sections (one machine per section, all at once). Starts when hf-send.sh pushes an hf/<job> branch.
+# Every section travels encrypted (the repo is public) and the finished video goes back encrypted with the same key.
+on:
+  push:
+    branches: ['hf/**']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      tag: ${{ steps.p.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "matrix=$(jq -c .sections job/job.json)" >> "$GITHUB_OUTPUT"
+          echo "tag=$(jq -r .tag job/job.json)" >> "$GITHUB_OUTPUT"
+      - name: Make the place the videos are delivered to
+        run: |
+          T=$(jq -r .tag job/job.json)
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --target "$GITHUB_SHA" --prerelease --title "$T" --notes "hyperframes render job (encrypted)"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        sec: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Tools and fonts
+        run: |
+          # the package mirror sometimes fails for a moment: try 4 times
+          for i in 1 2 3 4; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core >/dev/null && break
+            echo "apt try $i failed, waiting"; sleep $((i * 15))
+          done
+          command -v ffmpeg >/dev/null
+      - name: Unlock section ${{ matrix.sec }}
+        env:
+          HF_KEY: ${{ secrets.HF_RENDER_KEY }}
+        run: |
+          [ -n "$HF_KEY" ] || { echo "HF_RENDER_KEY secret missing"; exit 1; }
+          mkdir -p "w/${{ matrix.sec }}"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -pass env:HF_KEY -in "job/${{ matrix.sec }}.tar.enc" | tar -C "w/${{ matrix.sec }}" -xf -
+          ls -la "w/${{ matrix.sec }}" | head
+      - name: Render section ${{ matrix.sec }}
+        run: cd "w/${{ matrix.sec }}" && npx --yes hyperframes@0.8.150 render -o "$GITHUB_WORKSPACE/w/${{ matrix.sec }}.mp4" 2>&1 | grep -v '@hf-progress' | tail -40
+      - name: Lock it and hand it over
+        env:
+          HF_KEY: ${{ secrets.HF_RENDER_KEY }}
+        run: |
+          [ -s "w/${{ matrix.sec }}.mp4" ] || { echo "no video was made"; exit 1; }
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -salt -pass env:HF_KEY -in "w/${{ matrix.sec }}.mp4" -out "${{ matrix.sec }}.mp4.enc"
+          rm -rf w
+          gh release upload "${{ needs.plan.outputs.tag }}" "${{ matrix.sec }}.mp4.enc" --clobber
