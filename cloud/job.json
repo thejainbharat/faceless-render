@@ -1,0 +1,17 @@
+{
+ "name": "rushmore-room-behind-lincoln",
+ "tag": "prep-rushmore-room-behind-lincoln-1210-185247",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,19.0,29.0,47.0",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

@@ -1,0 +1,91 @@
+{
+ "duration": 60.748,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What is hiding in a tunnel behind Lincoln's head at Mount Rushmore?",
+   "start": 0.05,
+   "end": 3.829
+  },
+  {
+   "i": 1,
+   "text": "It's a box, left there for people in the far future.",
+   "start": 3.829,
+   "end": 6.877
+  },
+  {
+   "i": 2,
+   "text": "The sculptor, Gutzon Borglum, planned a huge room inside the mountain.",
+   "start": 6.877,
+   "end": 11.211
+  },
+  {
+   "i": 3,
+   "text": "It was meant to hold the documents most central to American democratic history.",
+   "start": 11.211,
+   "end": 15.844
+  },
+  {
+   "i": 4,
+   "text": "So by July 1939 his crew had blasted a seventy foot tunnel into the rock.",
+   "start": 15.844,
+   "end": 21.995
+  },
+  {
+   "i": 5,
+   "text": "Then Congress said to work only on the faces, so the work stopped.",
+   "start": 21.995,
+   "end": 25.996
+  },
+  {
+   "i": 6,
+   "text": "But in 1998 the National Park Service put something in the floor of the entry.",
+   "start": 25.996,
+   "end": 31.46
+  },
+  {
+   "i": 7,
+   "text": "It's a teakwood box inside a titanium vault, with a granite cap on top.",
+   "start": 31.46,
+   "end": 36.222
+  },
+  {
+   "i": 8,
+   "text": "And inside are sixteen enamel panels, so what do they say?",
+   "start": 36.222,
+   "end": 39.918
+  },
+  {
+   "i": 9,
+   "text": "They carry the words of historical documents, like the Declaration of Independence.",
+   "start": 39.918,
+   "end": 45.258
+  },
+  {
+   "i": 10,
+   "text": "They also tell how the mountain was carved, who carved it, and why those four presidents were picked.",
+   "start": 45.258,
+   "end": 51.248
+  },
+  {
+   "i": 11,
+   "text": "You can't go see them, because it's not open to visitors.",
+   "start": 51.248,
+   "end": 54.58
+  },
+  {
+   "i": 12,
+   "text": "They're for people who might wonder about this memorial in the distant future.",
+   "start": 54.58,
+   "end": 58.739
+  },
+  {
+   "i": 13,
+   "text": "So what do you think they'll make of us?",
+   "start": 58.739,
+   "end": 60.598
+  }
+ ]
+}

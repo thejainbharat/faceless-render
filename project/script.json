@@ -1,0 +1,58 @@
+{
+ "title": "Behind Lincoln's Head, a Room Nobody Finished",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.05,
+ "outro": 0.15,
+ "gap": 0,
+ "music": "bed",
+ "sources": [
+  "National Park Service, Hall of Records, nps.gov/moru/learn/historyculture/hall-of-records.htm",
+  "History.com, Mount Rushmore's Secret Chamber",
+  "Wikipedia, Construction of Mount Rushmore (panels include documents)"
+ ],
+ "lines": [
+  {
+   "text": "What is hiding in a tunnel behind Lincoln's head at Mount Rushmore?"
+  },
+  {
+   "text": "It's a box, left there for people in the far future."
+  },
+  {
+   "text": "The sculptor, Gutzon Borglum, planned a huge room inside the mountain."
+  },
+  {
+   "text": "It was meant to hold the documents most central to American democratic history."
+  },
+  {
+   "text": "So by July 1939 his crew had blasted a seventy foot tunnel into the rock."
+  },
+  {
+   "text": "Then Congress said to work only on the faces, so the work stopped."
+  },
+  {
+   "text": "But in 1998 the National Park Service put something in the floor of the entry."
+  },
+  {
+   "text": "It's a teakwood box inside a titanium vault, with a granite cap on top."
+  },
+  {
+   "text": "And inside are sixteen enamel panels, so what do they say?"
+  },
+  {
+   "text": "They carry the words of historical documents, like the Declaration of Independence."
+  },
+  {
+   "text": "They also tell how the mountain was carved, who carved it, and why those four presidents were picked."
+  },
+  {
+   "text": "You can't go see them, because it's not open to visitors."
+  },
+  {
+   "text": "They're for people who might wonder about this memorial in the distant future."
+  },
+  {
+   "text": "So what do you think they'll make of us?"
+  }
+ ]
+}
