@@ -1,0 +1,59 @@
+{
+  "title": "Greenland shark chapter 5: Born slow, grown up slow",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Nielsen et al. 2016, Science, 'Eye lens radiocarbon reveals centuries of longevity in the Greenland shark' (28 female sharks, 502 cm shark 392 +/- 120 years, maturity at least 156 +/- 22 years, bomb pulse only in sharks 220 cm or less)",
+    "National Geographic, 'Greenland sharks' (272 to 512 years, cartilage, under a centimeter a year)",
+    "PBS NewsHour, 'Meet the oldest known vertebrate in the world'",
+    "Scientific American, 'Newly crowned oldest vertebrate may live to 400' (carbon-14 in lens center, hydrogen bombs, any model is only as good as its data)",
+    "Wikipedia, Ommatokoita (copepod about 30 mm on the corneas)",
+    "Canada Department of Fisheries and Oceans, Greenland shark profile (cold water, depth, 6.4 m, tagging growth 262 to 270 cm in 16 years, sluggish, small eye)"
+  ],
+  "lines": [
+    {
+      "text": "The researchers also looked at when these sharks become adults, and they estimated that females reach sexual maturity at least around a hundred and fifty six years old, give or take about twenty two.",
+      "caps": "The researchers also | looked at when | these sharks become | adults, and they | estimated that females | reach sexual maturity | at least around | a hundred and | fifty six years | old, give or | take about | twenty two."
+    },
+    {
+      "text": "So a female shark would not be able to have babies until well over a hundred years after she was born, so a female does not breed until well over a century in.",
+      "caps": "So a female | shark would not | be able to | have babies until | well over a | hundred years after | she was born, | so a female | does not breed | until well over | a century in."
+    },
+    {
+      "text": "The paper words it as at least that age, so it is a floor and not an exact figure.",
+      "caps": "The paper words | it as at | least that age, | so it is | a floor and | not an | exact figure."
+    },
+    {
+      "text": "There is one last detail from the thumbnail, the little thing hanging off the eye.",
+      "caps": "There is one | last detail from | the thumbnail, the | little thing hanging | off the eye."
+    },
+    {
+      "text": "It's a copepod, a pinkish white crustacean about three centimeters long, and it is often found attached to the shark's eyes.",
+      "caps": "It's a copepod, | a pinkish white | crustacean about three | centimeters long, and | it is often | found attached to | the shark's eyes."
+    },
+    {
+      "text": "Scientists think the sharks do not rely much on keen eyesight, so it may not bother them the way you would expect.",
+      "caps": "Scientists think the | sharks do not | rely much on | keen eyesight, so | it may not | bother them the | way you | would expect."
+    },
+    {
+      "text": "Now back to the thing on the eye.",
+      "caps": "Now back to the | thing on the eye."
+    },
+    {
+      "text": "Wikipedia reports that the copepod is often attached to the cornea and can leave a shark almost completely blind, yet it does not seem to cut its life expectancy or its ability to hunt.",
+      "caps": "Wikipedia reports that the | copepod is often attached | to the cornea and | can leave a shark | almost completely blind, yet | it does not seem | to cut its life | expectancy or its ability | to hunt."
+    },
+    {
+      "text": "Canada's fisheries department says the eye on this shark is small, and it describes the shark as sluggish, eating fish and even seals, so vision may not be what it relies on most.",
+      "caps": "Canada's fisheries department says | the eye on this | shark is small, and | it describes the shark | as sluggish, eating fish | and even seals, so | vision may not be | what it relies | on most."
+    },
+    {
+      "text": "So the way you age an animal with no bones is by reading the one part of it that was there from the start, and the answer for the biggest shark they measured was about three hundred and ninety two years, give or take a lot.",
+      "caps": "So the way | you age an | animal with no | bones is by | reading the one | part of it | that was there | from the start, | and the answer | for the biggest | shark they measured | was about three | hundred and ninety | two years, give | or take | a lot."
+    }
+  ]
+}
