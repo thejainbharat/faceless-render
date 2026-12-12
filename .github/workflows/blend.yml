@@ -1,0 +1,65 @@
+name: blend-render
+# Renders a Blender (Python) scene: every machine takes every Nth frame, so the work is balanced. Sent by blend-send.sh, collected by blend-fetch.sh.
+# The scene travels encrypted (the repo is public) and the frames go back encrypted with the same key.
+on:
+  push:
+    branches: ['hf/**']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      tag: ${{ steps.p.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "matrix=$(jq -c .sections job/job.json)" >> "$GITHUB_OUTPUT"
+          echo "tag=$(jq -r .tag job/job.json)" >> "$GITHUB_OUTPUT"
+      - run: |
+          T=$(jq -r .tag job/job.json)
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --target "$GITHUB_SHA" --prerelease --title "$T" --notes "blender render job (encrypted)"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        sec: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Tools
+        run: |
+          for i in 1 2 3 4; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 libice6 >/dev/null && break
+            echo "apt try $i failed, waiting"; sleep $((i * 15))
+          done
+          pip install -q bpy==5.0.1 pillow numpy
+      - name: Unlock
+        env:
+          HF_KEY: ${{ secrets.HF_RENDER_KEY }}
+        run: |
+          mkdir -p w && openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -pass env:HF_KEY -in job/scene.tar.enc | tar -C w -xf -
+      - name: Render
+        run: |
+          cd w; S=${{ matrix.sec }}; K=$((10#${S#c})); N=$(jq -r .n ../job/job.json); F0=$(jq -r .first ../job/job.json); F1=$(jq -r .last ../job/job.json); SPP=$(jq -r .samples ../job/job.json)
+          python scene.py film $((F0 + K)) $F1 $SPP $N > log.txt 2>&1 || { tail -30 log.txt; exit 1; }
+          grep -c FRAME log.txt
+          ls out/*.png | sort | sed "s/^/file '/; s/$/'/" > list.txt
+          ffmpeg -v error -y -r 24 -f concat -safe 0 -i list.txt -fps_mode passthrough -c:v libx264 -preset medium -crf 7 -g 1 -pix_fmt yuv444p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -vf scale=out_color_matrix=bt709:out_range=tv "../$S.mp4"
+      - name: Lock it and hand it over
+        env:
+          HF_KEY: ${{ secrets.HF_RENDER_KEY }}
+        run: |
+          S=${{ matrix.sec }}; [ -s "$S.mp4" ] || { echo "no video was made"; exit 1; }
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -salt -pass env:HF_KEY -in "$S.mp4" -out "$S.mp4.enc"; rm -rf w "$S.mp4"
+          gh release upload "${{ needs.plan.outputs.tag }}" "$S.mp4.enc" --clobber
