@@ -1,0 +1,49 @@
+{
+ "duration": 60.022,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "So it starts with the middle of the eye lens.",
+   "start": 0.25,
+   "end": 2.659
+  },
+  {
+   "i": 1,
+   "text": "The center of a shark's lens formed when the shark was born, and the idea is that this spot holds a record from the start of its life.",
+   "start": 2.959,
+   "end": 10.968
+  },
+  {
+   "i": 2,
+   "text": "Scientists looked at the carbon-14 left in that center, which works like a slow clock, because the less of it that remains, the longer ago that tissue was made.",
+   "start": 11.268,
+   "end": 21.819
+  },
+  {
+   "i": 3,
+   "text": "They did this on the lenses of twenty eight dead female Greenland sharks, which means this was a study of animals that had already died, and the biggest one was that five meter shark.",
+   "start": 22.119,
+   "end": 33.974
+  },
+  {
+   "i": 4,
+   "text": "The eye lens keeps adding layers over the animal's life, so the middle is the oldest part, the part that was there at the start.",
+   "start": 34.274,
+   "end": 42.5
+  },
+  {
+   "i": 5,
+   "text": "A shark has no bones to read, so the lens was the closest thing to a record that stays put.",
+   "start": 42.8,
+   "end": 48.663
+  },
+  {
+   "i": 6,
+   "text": "But a clock that ticks slowly still needs something to check it against, so the team needed a marker with a known date, and that marker came from hydrogen bomb tests.",
+   "start": 48.964,
+   "end": 59.222
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Greenland shark chapter 3: The clock in the eye",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Nielsen et al. 2016, Science, 'Eye lens radiocarbon reveals centuries of longevity in the Greenland shark' (28 female sharks, 502 cm shark 392 +/- 120 years, maturity at least 156 +/- 22 years, bomb pulse only in sharks 220 cm or less)",
+    "National Geographic, 'Greenland sharks' (272 to 512 years, cartilage, under a centimeter a year)",
+    "PBS NewsHour, 'Meet the oldest known vertebrate in the world'",
+    "Scientific American, 'Newly crowned oldest vertebrate may live to 400' (carbon-14 in lens center, hydrogen bombs, any model is only as good as its data)",
+    "Wikipedia, Ommatokoita (copepod about 30 mm on the corneas)",
+    "Canada Department of Fisheries and Oceans, Greenland shark profile (cold water, depth, 6.4 m, tagging growth 262 to 270 cm in 16 years, sluggish, small eye)"
+  ],
+  "lines": [
+    {
+      "text": "So it starts with the middle of the eye lens.",
+      "caps": "So it starts | with the middle | of the | eye lens."
+    },
+    {
+      "text": "The center of a shark's lens formed when the shark was born, and the idea is that this spot holds a record from the start of its life.",
+      "caps": "The center of | a shark's lens | formed when the | shark was born, | and the idea | is that this | spot holds a | record from the | start of | its life."
+    },
+    {
+      "text": "Scientists looked at the carbon-14 left in that center, which works like a slow clock, because the less of it that remains, the longer ago that tissue was made.",
+      "caps": "Scientists looked at | the carbon-14 left | in that center, | which works like | a slow clock, | because the less | of it that | remains, the longer | ago that tissue | was made."
+    },
+    {
+      "text": "They did this on the lenses of twenty eight dead female Greenland sharks, which means this was a study of animals that had already died, and the biggest one was that five meter shark.",
+      "caps": "They did this | on the lenses | of twenty eight | dead female Greenland | sharks, which means | this was a | study of animals | that had already | died, and the | biggest one was | that five | meter shark."
+    },
+    {
+      "text": "The eye lens keeps adding layers over the animal's life, so the middle is the oldest part, the part that was there at the start.",
+      "caps": "The eye lens keeps | adding layers over the | animal's life, so the | middle is the oldest | part, the part that | was there at | the start."
+    },
+    {
+      "text": "A shark has no bones to read, so the lens was the closest thing to a record that stays put.",
+      "caps": "A shark has no | bones to read, so | the lens was the | closest thing to a | record that stays put."
+    },
+    {
+      "text": "But a clock that ticks slowly still needs something to check it against, so the team needed a marker with a known date, and that marker came from hydrogen bomb tests.",
+      "caps": "But a clock | that ticks slowly | still needs something | to check it | against, so the | team needed a | marker with a | known date, and | that marker came | from hydrogen | bomb tests."
+    }
+  ]
+}
