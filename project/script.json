@@ -1,0 +1,51 @@
+{
+  "title": "Greenland shark chapter 1: The shark with no birthday",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Nielsen et al. 2016, Science, 'Eye lens radiocarbon reveals centuries of longevity in the Greenland shark' (28 female sharks, 502 cm shark 392 +/- 120 years, maturity at least 156 +/- 22 years, bomb pulse only in sharks 220 cm or less)",
+    "National Geographic, 'Greenland sharks' (272 to 512 years, cartilage, under a centimeter a year)",
+    "PBS NewsHour, 'Meet the oldest known vertebrate in the world'",
+    "Scientific American, 'Newly crowned oldest vertebrate may live to 400' (carbon-14 in lens center, hydrogen bombs, any model is only as good as its data)",
+    "Wikipedia, Ommatokoita (copepod about 30 mm on the corneas)",
+    "Canada Department of Fisheries and Oceans, Greenland shark profile (cold water, depth, 6.4 m, tagging growth 262 to 270 cm in 16 years, sluggish, small eye)"
+  ],
+  "lines": [
+    {
+      "text": "There is a shark that was swimming in the Arctic before the United States existed, and scientists worked that out by looking at one tiny part of its eye.",
+      "caps": "There is a | shark that was | swimming in the | Arctic before the | United States existed, | and scientists worked | that out by | looking at one | tiny part of | its eye."
+    },
+    {
+      "text": "Its age comes out at about three hundred and ninety two years, though the honest range is two hundred and seventy two to five hundred and twelve.",
+      "caps": "Its age comes | out at about | three hundred and | ninety two years, | though the honest | range is two | hundred and seventy | two to five | hundred and twelve."
+    },
+    {
+      "text": "Even the youngest end of that range is older than the United States, which is why the title says what it says, and the number in the middle is an estimate.",
+      "caps": "Even the youngest | end of that | range is older | than the United | States, which is | why the title | says what it | says, and the | number in the | middle is | an estimate."
+    },
+    {
+      "text": "It's a Greenland shark, it lives in the cold water of the Arctic and the North Atlantic, and the puzzle is that nobody could just look at it and know how old it was.",
+      "caps": "It's a Greenland | shark, it lives | in the cold | water of the | Arctic and the | North Atlantic, and | the puzzle is | that nobody could | just look at | it and know | how old | it was."
+    },
+    {
+      "text": "Keep an eye on the little thing hanging off its eye in the thumbnail, because I'll come back to it.",
+      "caps": "Keep an eye | on the little | thing hanging off | its eye in | the thumbnail, because | I'll come back | to it."
+    },
+    {
+      "text": "Adults are usually between three and a half and five meters long, and the biggest one on record was six point four meters, about twenty one feet.",
+      "caps": "Adults are usually between | three and a half | and five meters long, | and the biggest one | on record was six | point four meters, about | twenty one feet."
+    },
+    {
+      "text": "It lives in water somewhere between minus two and seven degrees Celsius, usually deeper than two hundred meters, so almost nobody ever sees one.",
+      "caps": "It lives in water | somewhere between minus two | and seven degrees Celsius, | usually deeper than two | hundred meters, so almost | nobody ever sees one."
+    },
+    {
+      "text": "So how do you age an animal that has no bones at all, and what did these scientists actually find inside its eye?",
+      "caps": "So how do | you age an | animal that has | no bones at | all, and what | did these scientists | actually find inside | its eye?"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+ "duration": 72.995,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There is a shark that was swimming in the Arctic before the United States existed, and scientists worked that out by looking at one tiny part of its eye.",
+   "start": 0.25,
+   "end": 9.592
+  },
+  {
+   "i": 1,
+   "text": "Its age comes out at about three hundred and ninety two years, though the honest range is two hundred and seventy two to five hundred and twelve.",
+   "start": 9.892,
+   "end": 18.764
+  },
+  {
+   "i": 2,
+   "text": "Even the youngest end of that range is older than the United States, which is why the title says what it says, and the number in the middle is an estimate.",
+   "start": 19.064,
+   "end": 28.444
+  },
+  {
+   "i": 3,
+   "text": "It's a Greenland shark, it lives in the cold water of the Arctic and the North Atlantic, and the puzzle is that nobody could just look at it and know how old it was.",
+   "start": 28.744,
+   "end": 39.305
+  },
+  {
+   "i": 4,
+   "text": "Keep an eye on the little thing hanging off its eye in the thumbnail, because I'll come back to it.",
+   "start": 39.605,
+   "end": 44.846
+  },
+  {
+   "i": 5,
+   "text": "Adults are usually between three and a half and five meters long, and the biggest one on record was six point four meters, about twenty one feet.",
+   "start": 45.146,
+   "end": 54.283
+  },
+  {
+   "i": 6,
+   "text": "It lives in water somewhere between minus two and seven degrees Celsius, usually deeper than two hundred meters, so almost nobody ever sees one.",
+   "start": 54.583,
+   "end": 64.505
+  },
+  {
+   "i": 7,
+   "text": "So how do you age an animal that has no bones at all, and what did these scientists actually find inside its eye?",
+   "start": 64.805,
+   "end": 72.195
+  }
+ ]
+}

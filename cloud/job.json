@@ -1,0 +1,17 @@
+{
+ "name": "greenland-shark-392-1",
+ "tag": "prep-greenland-shark-392-1-1212-192155",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "46.5,52.4,56.5,60,63.5,66",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
