@@ -1,0 +1,17 @@
+{
+ "name": "pyramid-hidden-void-2",
+ "tag": "prep-pyramid-hidden-void-2-1214-191451",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "78",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

@@ -1,0 +1,55 @@
+{
+ "title": "Great Pyramid hidden void chapter 2: The Big Void",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Morishima et al., Nature 2017 (arXiv 1711.01576), 'Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons'",
+  "Procureur et al., Nature Communications 2023 (PMC9981702), corridor-shaped structure behind the north face of Khufu's Pyramid",
+  "IEEE Spectrum, 'Muon imaging finds hidden chamber in Great Pyramid of Giza'",
+  "National Geographic, Great Pyramid void discovered",
+  "Archaeology Magazine, 2 March 2023, north face corridor",
+  "Wikipedia, 'ScanPyramids'"
+ ],
+ "lines": [
+  {
+   "text": "In November 2017 the team reported a large void inside the pyramid, and they gave it a very plain name, the ScanPyramids Big Void."
+  },
+  {
+   "text": "It sits above the Grand Gallery, a passage inside the pyramid."
+  },
+  {
+   "text": "And they estimated that it is at least thirty meters long, with a cross section similar to the Grand Gallery itself."
+  },
+  {
+   "text": "Now you might wonder if one detector just had a glitch, and the team thought about that too."
+  },
+  {
+   "text": "They used three different kinds of muon detector, which were emulsion films, scintillators and gas detectors, and the void showed up on all three."
+  },
+  {
+   "text": "Some of those were inside the pyramid and the gas detectors were outside, in front of the north face."
+  },
+  {
+   "text": "Their paper says it was detected with high confidence by those three technologies."
+  },
+  {
+   "text": "Now here is what they could not tell."
+  },
+  {
+   "text": "All they have is a shape made of missing muons, so at first they could not say if the void is horizontal or sloping."
+  },
+  {
+   "text": "And their own paper says that right now there is no information about the role of this void."
+  },
+  {
+   "text": "The team put it very simply, it is there, what is it, we do not know."
+  },
+  {
+   "text": "So that was 2017, and meanwhile there was a second hidden space, much smaller, and this one they could actually go and look at."
+  }
+ ]
+}
