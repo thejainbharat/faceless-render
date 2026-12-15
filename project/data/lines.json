@@ -1,0 +1,79 @@
+{
+ "duration": 60.986,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How does a German submarine end up sunk by its own toilet?",
+   "start": 0.05,
+   "end": 3.473
+  },
+  {
+   "i": 1,
+   "text": "This is U-1206, and on 14 April 1945 it was off the coast of Scotland.",
+   "start": 3.553,
+   "end": 11.808
+  },
+  {
+   "i": 2,
+   "text": "Now the story goes that the captain used the toilet without asking the crewman trained to work it.",
+   "start": 11.888,
+   "end": 17.473
+  },
+  {
+   "i": 3,
+   "text": "Something went wrong, and a lot of seawater came flooding in.",
+   "start": 17.553,
+   "end": 20.916
+  },
+  {
+   "i": 4,
+   "text": "The batteries sit right under the toilet, so the water got into them, and that made chlorine gas.",
+   "start": 20.996,
+   "end": 26.803
+  },
+  {
+   "i": 5,
+   "text": "So the boat had to surface, and British aircraft found it and bombed it.",
+   "start": 26.883,
+   "end": 30.689
+  },
+  {
+   "i": 6,
+   "text": "The captain destroyed the secret material, and the boat was scuttled.",
+   "start": 30.769,
+   "end": 34.465
+  },
+  {
+   "i": 7,
+   "text": "Four men died and forty six survived.",
+   "start": 34.546,
+   "end": 36.829
+  },
+  {
+   "i": 8,
+   "text": "But that is only the version everybody tells.",
+   "start": 36.909,
+   "end": 39.512
+  },
+  {
+   "i": 9,
+   "text": "Later the wreck turned up on the seabed, and a survey of the site suggests the leak may have started when the boat ran into an older wreck in the same spot.",
+   "start": 39.592,
+   "end": 48.465
+  },
+  {
+   "i": 10,
+   "text": "And there is a third version, where the captain thought the war was lost and caused the leak on purpose.",
+   "start": 48.545,
+   "end": 54.227
+  },
+  {
+   "i": 11,
+   "text": "So did a toilet sink U-1206, or did something on the seabed get there first?",
+   "start": 54.307,
+   "end": 60.706
+  }
+ ]
+}

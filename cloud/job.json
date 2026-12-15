@@ -1,0 +1,16 @@
+{
+ "name": "u1206-toilet-submarine",
+ "tag": "prep-u1206-toilet-submarine-1215-191908",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

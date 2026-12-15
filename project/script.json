@@ -1,0 +1,24 @@
+{
+  "title": "The U-Boat Sunk by a Toilet (Or Was It?)",
+  "voice": "am_michael", "speed": 1.05, "lead": 0.05, "outro": 0.2, "gap": 0.08, "music": "bed",
+  "sources": [
+    "Wikipedia, German submarine U-1206: commissioned 16 March 1944; scuttled 14 April 1945 about eight nautical miles off Peterhead, Scotland; misuse of the new toilet caused large amounts of seawater to flood the boat; the leak flooded the batteries beneath the head, causing chlorine gas; no alternative but to surface, bombed by British aircraft; 4 dead and 46 survivors; wreck found in pipeline survey work; a survey suggests the leak may have followed running into a wreck at the same site",
+    "uboat.net, U-1206: Kptlt. Schlitt decided to use the toilet without consulting a rating trained in its operation; Schlitt had no choice but to destroy the secret material; scuttled 14 April 1945 off Peterhead; 4 dead and 46 survivors",
+    "Scottish Shipwrecks, U-1206: a problem with the submarine toilet which allegedly resulted in the ingress of substantial quantities of seawater; another version suggested that Schlitt, believing the war to be lost, intentionally caused a leak",
+    "NUMA, 'U-1206 flush ends wartime gamble' (Jan 2025): saltwater reacted with the battery acid and filled the sub with toxic chlorine gas; the boat was spotted by RAF planes which bombed the water; Schlitt later said he made the toilet story up"
+  ],
+  "lines": [
+    { "text": "How does a German submarine end up sunk by its own toilet?", "caps": "How does a *German | *submarine | end up *sunk | by its own *toilet" },
+    { "text": "This is U-1206, and on 14 April 1945 it was off the coast of Scotland.", "caps": "This is *U-1206 | and on | 14 *April 1945 | it was off the | *coast of Scotland" },
+    { "text": "Now the story goes that the captain used the toilet without asking the crewman trained to work it.", "caps": "Now the *story goes | that the *captain | used the *toilet | without *asking | the *crewman | trained to work it" },
+    { "text": "Something went wrong, and a lot of seawater came flooding in.", "caps": "Something went *wrong | and a lot of | *seawater | came *flooding in" },
+    { "text": "The batteries sit right under the toilet, so the water got into them, and that made chlorine gas.", "caps": "The *batteries | sit right under | the *toilet | so the *water | got into them | and that made | *chlorine gas" },
+    { "text": "So the boat had to surface, and British aircraft found it and bombed it.", "caps": "So the boat | had to *surface | and *British aircraft | found it | and *bombed it" },
+    { "text": "The captain destroyed the secret material, and the boat was scuttled.", "caps": "The captain | *destroyed | the *secret material | and the boat | was *scuttled" },
+    { "text": "Four men died and forty six survived.", "caps": "*Four men died | and | *forty six | survived" },
+    { "text": "But that is only the version everybody tells.", "caps": "But that is | only the *version | everybody *tells" },
+    { "text": "Later the wreck turned up on the seabed, and a survey of the site suggests the leak may have started when the boat ran into an older wreck in the same spot.", "caps": "Later the *wreck | turned up | on the *seabed | and a *survey | of the site | suggests | the leak *may | have started when | the boat *ran into | an *older wreck | in the same spot" },
+    { "text": "And there is a third version, where the captain thought the war was lost and caused the leak on purpose.", "caps": "And there is | a *third version | where the *captain | thought the | *war was lost | and caused the leak | *on purpose" },
+    { "text": "So did a toilet sink U-1206, or did something on the seabed get there first?", "caps": "So did a *toilet | sink *U-1206 | or did something | on the *seabed | get there *first" }
+  ]
+}
