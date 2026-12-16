@@ -1,0 +1,43 @@
+{
+ "duration": 66.83,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Voyager 1 has a twin, Voyager 2, which crossed the interstellar boundary in 2018, six years after Voyager 1 reached it in 2012.",
+   "start": 0.3,
+   "end": 11.821
+  },
+  {
+   "i": 1,
+   "text": "Voyager 2 is slower and travelling in a different direction, which is why it will not reach its own light-day until November 2035, according to NASA as reported by EarthSky.",
+   "start": 12.321,
+   "end": 25.417
+  },
+  {
+   "i": 2,
+   "text": "So that is nine more years, and it needs a spacecraft that is by then nearly sixty years old to still be listening.",
+   "start": 25.917,
+   "end": 32.753
+  },
+  {
+   "i": 3,
+   "text": "Nobody can say whether both of them will still be working by then, and I would rather tell you that than pretend I know.",
+   "start": 33.253,
+   "end": 40.498
+  },
+  {
+   "i": 4,
+   "text": "What we do know is that for now a message sent today would reach Voyager 1 tomorrow, and the answer would come back the day after.",
+   "start": 40.998,
+   "end": 49.138
+  },
+  {
+   "i": 5,
+   "text": "So when you think about a radio of around twenty two watts, forty nine years into its trip, the question I keep coming back to is this: when the last instrument finally goes quiet, will we know the moment it happens, or will we find out a day later?",
+   "start": 49.638,
+   "end": 65.53
+  }
+ ]
+}

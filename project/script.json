@@ -1,0 +1,43 @@
+{
+ "title": "Voyager one light-day chapter 5: What Comes Next",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.5,
+ "music": "bed",
+ "sources": [
+  "NASA, 'NASA's Voyager 1 makes history reaching one light-day from Earth' (18 Nov 2026)",
+  "NASA JPL, PIA17047 'Voyager signal spotted by Earth radio telescopes' (main transmitter around 22 watts)",
+  "NRAO, 'Is the 23 W Voyager transmitter power before or after amplification'",
+  "PBS NewsHour, 'Voyager 1 is now a light-day from Earth'",
+  "EarthSky, 'Voyager 1 1 light-day from Earth' (Voyager 2 November 2035)",
+  "NASA Science, Voyager mission pages"
+ ],
+ "lines": [
+  {
+   "text": "Voyager 1 has a twin, Voyager 2, which crossed the interstellar boundary in 2018, six years after Voyager 1 reached it in 2012.",
+   "caps": "*Voyager 1 has | a twin *Voyager | 2 which *crossed | the *interstellar boundary | in 2018 six | years after *Voyager | 1 *reached it | in 2012"
+  },
+  {
+   "text": "Voyager 2 is slower and travelling in a different direction, which is why it will not reach its own light-day until November 2035, according to NASA as reported by EarthSky.",
+   "caps": "*Voyager 2 is | slower and *travelling | in a *different | *direction which is | why it will | not *reach its | own *light-day until | November 2035 *according | to NASA as | *reported by EarthSky"
+  },
+  {
+   "text": "So that is nine more years, and it needs a spacecraft that is by then nearly sixty years old to still be listening.",
+   "caps": "So that is | nine more *years | and it *needs | a *spacecraft that | is by then | *nearly sixty years | old to *still | be *listening"
+  },
+  {
+   "text": "Nobody can say whether both of them will still be working by then, and I would rather tell you that than pretend I know.",
+   "caps": "*Nobody can say | *whether both of | them will *still | be *working by | then and I | would *rather tell | you that than | *pretend I know"
+  },
+  {
+   "text": "What we do know is that for now a message sent today would reach Voyager 1 tomorrow, and the answer would come back the day after.",
+   "caps": "What we do | know is that | for now a | *message sent today | would reach *Voyager | 1 *tomorrow and | the *answer would | come back the | day *after"
+  },
+  {
+   "text": "So when you think about a radio of around twenty two watts, forty nine years into its trip, the question I keep coming back to is this: when the last instrument finally goes quiet, will we know the moment it happens, or will we find out a day later?",
+   "caps": "So when you | *think about a | radio of *around | *twenty two watts | *forty nine years | into its trip | the *question I | keep *coming back | to is this | when the last | *instrument finally goes | *quiet will we | know the *moment | it *happens or | will we find | out a | day *later"
+  }
+ ]
+}
