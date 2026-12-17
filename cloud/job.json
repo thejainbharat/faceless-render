@@ -1,0 +1,14 @@
+{
+ "name": "super-kamiokande-4",
+ "tag": "prep-super-kamiokande-4-1217-184816",
+ "steps": [
+  "voice",
+  "words"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

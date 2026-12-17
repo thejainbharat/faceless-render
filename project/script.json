@@ -1,0 +1,53 @@
+{
+ "title": "Super-Kamiokande chapter 4: The Morning It Broke",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "Super-Kamiokande Observatory, ICRR University of Tokyo (detector, 5 minute, history pages)",
+  "Wikipedia, 'Super-Kamiokande' and 'Takaaki Kajita'",
+  "Physics Today, 'Accident cripples Super-Kamiokande neutrino observatory'",
+  "Physics World, 2015 Nobel Prize for Physics",
+  "CERN Courier, Super-Kamiokande rebuild",
+  "EurekAlert, Super-Kamiokande accident release",
+  "APS Physics, Viewpoint v8/97",
+  "HyperPhysics, Kamiokande"
+ ],
+ "lines": [
+  {
+   "text": "Here is what happened. The tank had been emptied so that some burned out tubes could be replaced, and on the twelfth of November 2001 it was being filled back up with water.",
+   "caps": "Here is what *happened. | The *tank had been | *emptied so that some | *burned out tubes could | be *replaced, and on | the twelfth of *November | 2001 it was *being | *filled back up with water."
+  },
+  {
+   "text": "And at some point during that refill, one tube imploded.",
+   "caps": "And at some *point | *during that refill, | one tube *imploded."
+  },
+  {
+   "text": "The shock wave went through the water and cracked the tubes around it, and then the ones around those, in a chain reaction that went right through the tank.",
+   "caps": "The *shock wave went | *through the water and | *cracked the tubes around | it, and *then the | ones *around those, | in a chain *reaction | that went right *through | the *tank."
+  },
+  {
+   "text": "Almost all the tubes below the water line burst, and only a few rows near the surface were left.",
+   "caps": "*Almost all the tubes | *below the water line | *burst, and only a | few *rows near the | *surface were left."
+  },
+  {
+   "text": "And the count depends on who you ask, the observatory itself says more than six thousand seven hundred inner tubes were broken, and reports at the time said around seven thousand, so we are talking about more than half of the roughly eleven thousand.",
+   "caps": "And the count *depends | on who *you ask, | the *observatory itself says | more than six *thousand | seven *hundred inner tubes | were broken, and *reports | at the *time said | around seven *thousand, | so we are *talking | *about more than half | of the roughly eleven *thousand."
+  },
+  {
+   "text": "The smaller tubes on the outer layer were hit too, about eleven hundred of them.",
+   "caps": "The *smaller tubes on | the *outer layer were | hit too, about *eleven | *hundred of them."
+  },
+  {
+   "text": "What set off that first tube is something the early reports could only guess at, and they gave a few different ideas, including that the water pressure was too high, so I am only going to say what they all agree on, which is that one tube went and the shock wave did the rest.",
+   "caps": "What *set off that | first tube is *something | the early *reports could | only *guess at, | and they *gave a | few *different ideas, | *including that the water | *pressure was too high, | so I am *only | *going to say what | they all *agree on, | *which is that one | *tube went and the | *shock wave did the rest."
+  },
+  {
+   "text": "The director said something in the days after, though.",
+   "caps": "The director said *something | in the days after, *though."
+  }
+ ]
+}
