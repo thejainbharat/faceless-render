@@ -1,0 +1,23 @@
+{
+  "title": "Where Does the Space Station Go When It Dies?",
+  "voice": "am_michael", "speed": 1.0, "lead": 0.3, "outro": 0.6, "gap": 0.24, "music": "bed",
+  "sources": [
+    "NASA news release, NASA Selects International Space Station U.S. Deorbit Vehicle: SpaceX selected, single-award contract with a total potential value of $843 million; the launch service will be a future procurement",
+    "TechCrunch 2024-06-26, SpaceX scores $843M NASA contract to deorbit ISS in 2030: contract valued at as much as $843 million; launch contract announced separately; the vehicle and the ISS will destructively break up as they reenter",
+    "Spaceflight Now 2024-07-18, NASA plans for space station's demise with new SpaceX deorbit vehicle: launch about one-and-a-half years before the final re-entry burn, dock to the forward port, then allow ISS to begin drifting down, final burn four days later; remote areas of the south Pacific offer unpopulated splashdown zones",
+    "Planetary Society, How NASA plans to deorbit the International Space Station: at its low altitude the ISS is continually pulled closer to Earth by atmospheric drag; some bigger pieces will survive",
+    "NASA FAQs, The International Space Station Transition Plan: uncontrolled re-entry would result in very large pieces of debris with a large debris footprint; a responsible, controlled, and targeted deorbit into a remote ocean area"
+  ],
+  "lines": [
+    { "text": "How do you throw away a space station that is still flying over your head right now?", "caps": "How do you | *throw away | a space station | that is still | *flying | over your head | right *now" },
+    { "text": "NASA picked SpaceX to build a spacecraft for it, in a contract worth up to eight hundred and forty three million dollars.", "caps": "NASA *picked | *SpaceX | to build | a *spacecraft | for it | in a *contract | worth up to | *eight hundred | and forty three | *million dollars" },
+    { "text": "And that price is only the vehicle, because the launch is a separate deal that comes later.", "caps": "And that price | is only | the *vehicle | because | the *launch | is a *separate deal | that comes *later" },
+    { "text": "It goes up about a year and a half before the end, and then it docks with the station.", "caps": "It goes *up | about a *year | and a half | before the *end | and then | it *docks | with the station" },
+    { "text": "Once it checks out, NASA lets the station start drifting down.", "caps": "Once it | *checks out | NASA lets | the station | start *drifting | *down" },
+    { "text": "It drifts because it's so low the thin air keeps pulling it closer, and NASA says an uncontrolled fall would leave very large pieces of debris over a large area.", "caps": "It drifts | because it's | so *low | the *thin air | keeps pulling | it *closer | and NASA says | an *uncontrolled | fall would leave | very *large pieces | of debris | over a | *large area" },
+    { "text": "So about four days later the vehicle does the final reentry burn.", "caps": "So about | *four days | later | the vehicle does | the *final | *reentry burn" },
+    { "text": "The station breaks up on the way down, and some of the bigger pieces will survive.", "caps": "The station | *breaks up | on the way down | and some of | the *bigger pieces | will *survive" },
+    { "text": "That's why the plan is a targeted deorbit into a remote ocean area, and the South Pacific has unpopulated splashdown zones.", "caps": "That's why | the plan is | a *targeted | deorbit | into a | *remote ocean | area | and the | *South Pacific | has *unpopulated | splashdown zones" },
+    { "text": "All of this is planned around 2030, so where in all that empty ocean do you think it should land?", "caps": "All of this | is *planned | around *2030 | so *where | in all that | *empty ocean | do you think | it should *land" }
+  ]
+}
