@@ -1,0 +1,19 @@
+{
+ "name": "ant-mill",
+ "tag": "prep-ant-mill-1222-184415",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "0.0,0.3,6.5,12,22",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}

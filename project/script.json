@@ -1,0 +1,23 @@
+{
+  "title": "The Giant Ring of Ants Nobody Led",
+  "voice": "am_michael", "speed": 1.0, "lead": 0.3, "outro": 0.5, "gap": 0.1, "music": "bed",
+  "sources": [
+    "Wikipedia, Ant mill: Beebe first described the phenomenon in 1921 (mill 370 m / 1,210 ft in circumference, from Edge of the Jungle); separated army ants lose the pheromone track and begin to follow one another; ants might eventually die of exhaustion; each ant needed two and a half hours for one revolution",
+    "Futility Closet 2015, 'Round and Round': Beebe came upon a mill 365 meters in circumference; each ant would require 2.5 hours for one circuit",
+    "A-Z Animals, 'Why do ants walk in circles till they die': Beebe described a mill with a circumference of 1,200 feet; the lead ant, not knowing it is in the lead, follows the trail of the others"
+  ],
+  "lines": [
+    { "text": "What happens when thousands of ants turn into a loop with no leader?", "caps": "What happens | when *thousands | of ants | turn into | a *loop | with no *leader" },
+    { "text": "In 1921 William Beebe came across a ring of army ants.", "caps": "In *1921 | William *Beebe | came across | a *ring | of army ants" },
+    { "text": "It was reported by Beebe in 1921 as about 370 meters around, with a person drawn beside it for scale.", "caps": "It was *reported | by Beebe | in 1921 | as about | *370 meters | around | with a *person | drawn beside it | for *scale" },
+    { "text": "Each ant would need about two and a half hours to go around once.", "caps": "Each *ant | would need about | two and a half | *hours | to go | around *once" },
+    { "text": "Army ants walk by following a scent trail left by the ants ahead.", "caps": "Army ants | walk by | following | a *scent trail | left by | the ants *ahead" },
+    { "text": "But when some of them get separated, they lose that trail.", "caps": "But when | some of them | get *separated | they *lose | that trail" },
+    { "text": "So each ant follows the ant in front of it, and the ants at the front end up following the ants at the back.", "caps": "So each ant | *follows | the ant | in *front | and the ants | at the front | end up following | the ants | at the *back" },
+    { "text": "That closes the ring, and the whole thing starts to turn.", "caps": "That *closes | the ring | and the whole thing | starts to *turn" },
+    { "text": "Nobody is steering it, because every ant is doing what it always does.", "caps": "*Nobody | is steering it | because | every ant | is doing | what it | *always does" },
+    { "text": "Which means ants in a ring like this can circle until exhausted.", "caps": "Which means | ants in a ring | like this | can *circle | until *exhausted" },
+    { "text": "So no leader went wrong here, because there never was one.", "caps": "So no *leader | went wrong here | because | there *never | was one" },
+    { "text": "It is a loop with no leader, and it makes you wonder how many loops we follow because everyone ahead is doing it.", "caps": "It is a *loop | with no *leader | and it makes you | *wonder | how many *loops | we follow | because | everyone ahead | is doing it" }
+  ]
+}
