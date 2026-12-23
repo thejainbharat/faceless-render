@@ -1,0 +1,32 @@
+name: omnivoice
+on:
+  push:
+    branches: ['omni/**']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Libraries (CPU torch + omnivoice)
+        run: |
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r req.txt soundfile
+      - name: Make samples
+        run: python gen.py 2>&1 | tee run.log
+      - name: Deliver results
+        if: always()
+        run: |
+          mkdir -p out; cp run.log out/ 2>/dev/null || true
+          (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)) || true
+          for f in out/*.wav; do [ -e "$f" ] && ffmpeg -v error -y -i "$f" -b:a 192k "${f%.wav}.mp3"; done
+          tar -czf result.tgz -C out .
+          TAG=$(python -c "import json;print(json.load(open('samples.json'))['tag'])")
+          gh release create "$TAG" --target "$GITHUB_SHA" --prerelease --title "$TAG" --notes "omnivoice samples" result.tgz

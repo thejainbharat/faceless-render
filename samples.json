@@ -1,0 +1,11 @@
+{
+ "text": "I'm a button on an office shirt. And I cannot hold on much longer. He used to button me with one hand. Now, he has to hold his breath. And today, right in the middle of a client meeting...",
+ "samples": [
+  {
+   "id": "d7",
+   "instruct": "male, middle-aged, high pitch, indian accent",
+   "seed": 7
+  }
+ ],
+ "tag": "omni-1223-161850"
+}
