@@ -1,0 +1,61 @@
+{
+ "duration": 59.692,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Under your feet at Hoover Dam is a clock built to still work in 26,000 years.",
+   "start": 0.3,
+   "end": 5.933
+  },
+  {
+   "i": 1,
+   "text": "So how does a floor tell time when nothing on it ticks?",
+   "start": 6.053,
+   "end": 9.039
+  },
+  {
+   "i": 2,
+   "text": "It's a star map by a sculptor called Oskar Hansen, showing the stars on the night the dam was dedicated, September 30th, 1935.",
+   "start": 9.159,
+   "end": 19.555
+  },
+  {
+   "i": 3,
+   "text": "The Earth wobbles on its tilted axis, and one full wobble takes about 26,000 years.",
+   "start": 19.675,
+   "end": 26.229
+  },
+  {
+   "i": 4,
+   "text": "Hansen marked that circle in the floor, so the stars against it work like a clock face.",
+   "start": 26.349,
+   "end": 31.69
+  },
+  {
+   "i": 5,
+   "text": "So someone in the far future could work out when the dam was finished, and Long Now says within a day.",
+   "start": 31.81,
+   "end": 37.983
+  },
+  {
+   "i": 6,
+   "text": "The wobble moves the North Star, so today it is Polaris, but the floor marks Thuban, the North Star when Egypt built the Great Pyramid.",
+   "start": 38.103,
+   "end": 47.461
+  },
+  {
+   "i": 7,
+   "text": "It also marks Vega, our North Star in about 12,000 years.",
+   "start": 47.581,
+   "end": 51.872
+  },
+  {
+   "i": 8,
+   "text": "Major parts of the dam will likely still be standing hundreds of thousands of years from now, so this clock might get read.",
+   "start": 51.992,
+   "end": 59.322
+  }
+ ]
+}

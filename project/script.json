@@ -1,0 +1,51 @@
+{
+ "title": "Hoover Dam Hid a Clock That Runs 26,000 Years",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.25,
+ "gap": 0.12,
+ "music": "bed",
+ "sources": [
+  "Long Now Foundation, The 26,000 Year Astronomical Monument Hidden in Plain Sight (longnow.org)",
+  "StarDate, Hoover Dam star map (legacy.stardate.org/print/20602 and stardate.org/?p=8773)"
+ ],
+ "lines": [
+  {
+   "text": "Under your feet at Hoover Dam is a clock built to still work in 26,000 years.",
+   "caps": "Under *your feet | at *Hoover Dam | is a *clock | built to still work | in *26,000 years"
+  },
+  {
+   "text": "So how does a floor tell time when nothing on it ticks?",
+   "caps": "So how does | a *floor | tell *time | when *nothing | on it ticks"
+  },
+  {
+   "text": "It's a star map by a sculptor called Oskar Hansen, showing the stars on the night the dam was dedicated, September 30th, 1935.",
+   "caps": "It's a *star map | by a sculptor | called *Oskar Hansen | showing the *stars | on the night | the dam was *dedicated | *September 30th | *1935"
+  },
+  {
+   "text": "The Earth wobbles on its tilted axis, and one full wobble takes about 26,000 years.",
+   "caps": "The *Earth | *wobbles | on its *tilted axis | and one full wobble | takes about | *26,000 years"
+  },
+  {
+   "text": "Hansen marked that circle in the floor, so the stars against it work like a clock face.",
+   "caps": "Hansen *marked | that *circle | in the floor | so the *stars | against it | work like a | *clock face"
+  },
+  {
+   "text": "So someone in the far future could work out when the dam was finished, and Long Now says within a day.",
+   "caps": "So someone | in the *far future | could work out | when the dam | was *finished | and *Long Now | says within | a *day"
+  },
+  {
+   "text": "The wobble moves the North Star, so today it is Polaris, but the floor marks Thuban, the North Star when Egypt built the Great Pyramid.",
+   "caps": "The wobble | moves the | *North Star | so today | it is *Polaris | but the floor | marks *Thuban | the North Star | when *Egypt | built the | *Great Pyramid"
+  },
+  {
+   "text": "It also marks Vega, our North Star in about 12,000 years.",
+   "caps": "It also | marks *Vega | our *North Star | in about | *12,000 years"
+  },
+  {
+   "text": "Major parts of the dam will likely still be standing hundreds of thousands of years from now, so this clock might get read.",
+   "caps": "Major parts | of the *dam | will likely | still be *standing | hundreds of *thousands | of years from now | so this *clock | might get *read"
+  }
+ ]
+}

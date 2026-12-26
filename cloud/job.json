@@ -1,0 +1,10 @@
+{
+ "name": "hoover-dam-star-clock",
+ "tag": "render-hoover-dam-star-clock-1226-185028",
+ "fps": 30,
+ "parts": 3,
+ "software_gl": false,
+ "qs": "",
+ "piece": 6,
+ "piece_timeout": 1200
+}
