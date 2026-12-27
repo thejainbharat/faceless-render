@@ -1,0 +1,45 @@
+{
+  "title": "Lake Vostok chapter 3: The race and the fear",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "Scientific American, 'Russian Team Breaches Buried Antarctic Lake' (Feb 2012)",
+    "National Geographic, 'Russians Reach Lake Vostok' (Feb 2012)",
+    "NBC News, Lake Vostok drilling report (Feb 2012)",
+    "Live Science, 'What Is Lake Vostok?'",
+    "Wikipedia, 'Lake Vostok' and 'Subglacial lake' (second source, worded softly)"
+  ],
+  "lines": [
+    {
+      "text": "So the Russians had been drilling toward the lake since the late nineteen nineties, and the drill they were using was not even built for this."
+    },
+    {
+      "text": "It was designed to bring up long tubes of ice for climate research, which means it could fetch ice but it could not fetch water."
+    },
+    {
+      "text": "And to stop a hole that deep from freezing shut, they filled it with kerosene and Freon, and National Geographic reported that the hole had been kept open with kerosene and antifreeze for about thirty years."
+    },
+    {
+      "text": "This is where a lot of scientists got nervous, because the lake had been sealed for millions of years and the fear was that the fuel could get into the water and ruin the very thing people wanted to study."
+    },
+    {
+      "text": "The Russians said the fluid would never touch the lake, because it is lighter than water, so when the lake was breached the water would push up the hole and the fluid would be pushed up and away instead of down into it."
+    },
+    {
+      "text": "Meanwhile the United States and the United Kingdom were getting ready to drill into other lakes under the ice, and some scientists were calling it a race to the lakes."
+    },
+    {
+      "text": "So in early February 2012, with the summer running out and the drill only meters from the lake, the rumors started."
+    },
+    {
+      "text": "Some reports said they had already broken through, but one scientist said to treat that with skepticism until there was an official announcement."
+    },
+    {
+      "text": "So everyone was waiting for the real news."
+    }
+  ]
+}

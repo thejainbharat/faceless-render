@@ -1,0 +1,17 @@
+{
+ "name": "lake-vostok-sealed-lake-3",
+ "tag": "prep-lake-vostok-sealed-lake-3-1227-190617",
+ "steps": [
+  "check",
+  "cues",
+  "mix",
+  "sheet",
+  "frames"
+ ],
+ "voice": "kokoro",
+ "frames": "1.0,3.0,28.8",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
