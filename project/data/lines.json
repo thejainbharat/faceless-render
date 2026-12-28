@@ -1,0 +1,43 @@
+{
+ "duration": 53.378,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The usual estimate is that about 80 million trees were knocked down, over roughly 2,150 square kilometers, which is around 830 square miles.",
+   "start": 0.25,
+   "end": 11.877
+  },
+  {
+   "i": 1,
+   "text": "Okay, one honest note, because other sources give a smaller area, so these numbers are estimates and they do differ a bit depending on who counted.",
+   "start": 12.177,
+   "end": 21.789
+  },
+  {
+   "i": 2,
+   "text": "But the pattern of the damage is clear, because the trees fell outward, away from the center of the blast, in what is called a radial pattern.",
+   "start": 22.089,
+   "end": 30.857
+  },
+  {
+   "i": 3,
+   "text": "And at the middle it gets stranger, because a five mile swath of trees was scorched and had every branch blown off, and yet they were still standing upright.",
+   "start": 31.157,
+   "end": 40.335
+  },
+  {
+   "i": 4,
+   "text": "Further out, the trees had fallen away from the center instead.",
+   "start": 40.635,
+   "end": 44.189
+  },
+  {
+   "i": 5,
+   "text": "So here is a forest knocked flat with no hole at the center, and the first man to go and look properly was hoping to find one.",
+   "start": 44.489,
+   "end": 52.578
+  }
+ ]
+}

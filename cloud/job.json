@@ -1,0 +1,10 @@
+{
+ "name": "tunguska-2",
+ "tag": "render-tunguska-2-1228-200848",
+ "fps": 30,
+ "parts": 3,
+ "software_gl": false,
+ "qs": "",
+ "piece": 6,
+ "piece_timeout": 1200
+}

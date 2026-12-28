@@ -1,0 +1,43 @@
+{
+ "title": "Tunguska chapter 2: The flattened forest",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "APS News 2018, 'Tunguska event' (30 June 1908 morning; five-mile swath scorched and standing; radial pattern; Kulik 1921 and 1927, no crater, pothole bogs; strong consensus asteroid-like; Chelyabinsk 2013 similar but smaller)",
+  "NASA Earth Observatory, 'A Cosmic Explosion over Siberia' (50 to 100 m; airburst about 6 to 10 km up; direct evidence of crater or object elusive; ongoing study and debate)",
+  "EarthSky, 'What is the Tunguska explosion' (bluish light, 830 square miles, 50 to 80 m stony asteroid, Chelyabinsk gave vital clues)",
+  "Royal Museums Greenwich, 'The Tunguska event' (witness: sky split in two; 1287 km2 and 80,000,000 trees; comet theory 1930; air burst; still an impact event)",
+  "Scientific American, Chelyabinsk meteor (19 m rock, 45 to 30 km up, about 1,500 injured, windows shattered)",
+  "Wikipedia, 'Tunguska event' and 'Chelyabinsk meteor' (second source: Suslov's crater stump, 5 to 10 km altitude, about 500 kt)"
+ ],
+ "lines": [
+  {
+   "text": "The usual estimate is that about 80 million trees were knocked down, over roughly 2,150 square kilometers, which is around 830 square miles.",
+   "caps": "The usual *estimate | is that about | *80 million trees | were *knocked down, | over roughly *2,150 | square kilometers, which | is around *830 | square miles."
+  },
+  {
+   "text": "Okay, one honest note, because other sources give a smaller area, so these numbers are estimates and they do differ a bit depending on who counted.",
+   "caps": "Okay, one *honest | note, because other | *sources give a | *smaller area, so | these numbers are | *estimates and they | do *differ a | bit depending on | who *counted."
+  },
+  {
+   "text": "But the pattern of the damage is clear, because the trees fell outward, away from the center of the blast, in what is called a radial pattern.",
+   "caps": "But the *pattern | of the damage | is clear, because | the trees fell | *outward, away from | the *center of | the blast, in | what is called | a *radial pattern."
+  },
+  {
+   "text": "And at the middle it gets stranger, because a five mile swath of trees was scorched and had every branch blown off, and yet they were still standing upright.",
+   "caps": "And at the | *middle it gets | stranger, because a | *five mile swath | of trees was | *scorched and had | every *branch blown | off, and yet | they were still | *standing upright."
+  },
+  {
+   "text": "Further out, the trees had fallen away from the center instead.",
+   "caps": "*Further out, the | trees had *fallen | away from the | *center instead."
+  },
+  {
+   "text": "So here is a forest knocked flat with no hole at the center, and the first man to go and look properly was hoping to find one.",
+   "caps": "So here is | a forest *knocked | *flat with no | *hole at the | center, and the | *first man to | go and look | properly was *hoping | to find *one."
+  }
+ ]
+}
