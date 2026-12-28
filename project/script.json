@@ -1,0 +1,51 @@
+{
+ "title": "Tunguska chapter 4: Comet, asteroid and the other theories",
+ "voice": "am_michael",
+ "speed": 1,
+ "lead": 0.25,
+ "outro": 0.5,
+ "gap": 0.3,
+ "music": "bed",
+ "sources": [
+  "APS News 2018, 'Tunguska event' (30 June 1908 morning; five-mile swath scorched and standing; radial pattern; Kulik 1921 and 1927, no crater, pothole bogs; strong consensus asteroid-like; Chelyabinsk 2013 similar but smaller)",
+  "NASA Earth Observatory, 'A Cosmic Explosion over Siberia' (50 to 100 m; airburst about 6 to 10 km up; direct evidence of crater or object elusive; ongoing study and debate)",
+  "EarthSky, 'What is the Tunguska explosion' (bluish light, 830 square miles, 50 to 80 m stony asteroid, Chelyabinsk gave vital clues)",
+  "Royal Museums Greenwich, 'The Tunguska event' (witness: sky split in two; 1287 km2 and 80,000,000 trees; comet theory 1930; air burst; still an impact event)",
+  "Scientific American, Chelyabinsk meteor (19 m rock, 45 to 30 km up, about 1,500 injured, windows shattered)",
+  "Wikipedia, 'Tunguska event' and 'Chelyabinsk meteor' (second source: Suslov's crater stump, 5 to 10 km altitude, about 500 kt)"
+ ],
+ "lines": [
+  {
+   "text": "One idea, suggested in the 1930s, was that it was a small comet, which a museum says would explain the missing crater.",
+   "caps": "One idea, suggested | in the 1930s, | was that it | was a small | comet, which a | museum says would | explain the missing | crater."
+  },
+  {
+   "text": "Later, other researchers argued for a dense rocky asteroid instead.",
+   "caps": "Later, other researchers | argued for a | dense rocky asteroid | instead."
+  },
+  {
+   "text": "Today most scientists think it was an asteroid-like object, and NASA's Earth Observatory describes an object between 50 and 100 meters across.",
+   "caps": "Today most scientists | think it was | an asteroid-like object, | and NASA's Earth | Observatory describes an | object between 50 | and 100 meters | across."
+  },
+  {
+   "text": "But I should say that estimates differ, because other sources put it at about 50 to 80 meters, so nobody can give you one clean number.",
+   "caps": "But I should | say that estimates | differ, because other | sources put it | at about 50 | to 80 meters, | so nobody can | give you one | clean number."
+  },
+  {
+   "text": "And NASA is also plain that direct evidence of a crater or of the object itself is still elusive, and that it is a topic of ongoing study and debate.",
+   "caps": "And NASA is | also plain that | direct evidence of | a crater or | of the object | itself is still | elusive, and that | it is a | topic of ongoing | study and debate."
+  },
+  {
+   "text": "So the honest picture is that most scientists think it broke up in the air, and that direct evidence of it is still described as elusive.",
+   "caps": "So the honest | picture is that | most scientists think | it broke up | in the air, | and that direct | evidence of it | is still described | as elusive."
+  },
+  {
+   "text": "It still counts as an impact event, even without a hole.",
+   "caps": "It still counts | as an impact | event, even without | a hole."
+  },
+  {
+   "text": "Which brings us to a morning in 2013, when a similar but smaller explosion happened, and this time we have a lot more to go on.",
+   "caps": "Which brings us | to a morning | in 2013, when | a similar but | smaller explosion happened, | and this time | we have a | lot more to | go on."
+  }
+ ]
+}

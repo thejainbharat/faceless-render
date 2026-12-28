@@ -1,0 +1,55 @@
+{
+ "duration": 68.275,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "One idea, suggested in the 1930s, was that it was a small comet, which a museum says would explain the missing crater.",
+   "start": 0.25,
+   "end": 9.453
+  },
+  {
+   "i": 1,
+   "text": "Later, other researchers argued for a dense rocky asteroid instead.",
+   "start": 9.753,
+   "end": 14.011
+  },
+  {
+   "i": 2,
+   "text": "Today most scientists think it was an asteroid-like object, and NASA's Earth Observatory describes an object between 50 and 100 meters across.",
+   "start": 14.311,
+   "end": 25.258
+  },
+  {
+   "i": 3,
+   "text": "But I should say that estimates differ, because other sources put it at about 50 to 80 meters, so nobody can give you one clean number.",
+   "start": 25.558,
+   "end": 34.669
+  },
+  {
+   "i": 4,
+   "text": "And NASA is also plain that direct evidence of a crater or of the object itself is still elusive, and that it is a topic of ongoing study and debate.",
+   "start": 34.969,
+   "end": 45.756
+  },
+  {
+   "i": 5,
+   "text": "So the honest picture is that most scientists think it broke up in the air, and that direct evidence of it is still described as elusive.",
+   "start": 46.056,
+   "end": 54.307
+  },
+  {
+   "i": 6,
+   "text": "It still counts as an impact event, even without a hole.",
+   "start": 54.607,
+   "end": 58.229
+  },
+  {
+   "i": 7,
+   "text": "Which brings us to a morning in 2013, when a similar but smaller explosion happened, and this time we have a lot more to go on.",
+   "start": 58.529,
+   "end": 67.475
+  }
+ ]
+}
