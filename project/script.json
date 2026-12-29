@@ -1,0 +1,68 @@
+{
+  "title": "Antikythera chapter 5: Who made it",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "PMC / Freeth et al 2021, Scientific Reports 11, 5821 (UCL model of the front planetary display; 462 and 442 year cycles)",
+    "ScienceDaily, UCL release on the 2021 model",
+    "Science Museum Group, Antikythera Mechanism",
+    "Scientific American, Antikythera Mechanism",
+    "History.com",
+    "National Geographic",
+    "Wikipedia, Antikythera mechanism (wreck 70 to 60 BC, 82 fragments, about a third survives)"
+  ],
+  "lines": [
+    {
+      "text": "And here is the honest answer, which is that nobody knows for sure.",
+      "caps": "And *here is | the honest answer, | which is that | nobody knows | for *sure."
+    },
+    {
+      "text": "Scientists think it was designed and built by ancient Greek scientists, but Scientific American says the question of where it came from and who made it is still open.",
+      "caps": "*Scientists think it | was designed and | built by *ancient | Greek scientists, but | *Scientific American says | the question of | *where it came | from and who | *made it is | still open."
+    },
+    {
+      "text": "Another source says it was designed and constructed by Hellenistic scientists, which points the same way.",
+      "caps": "*Another source says | it was designed | and *constructed by | *Hellenistic scientists, | which points | the *same way."
+    },
+    {
+      "text": "One team thinks it may have been made in Syracuse in Sicily, but that is a thought, and not a proven fact.",
+      "caps": "One team *thinks | it may have | *been made in | Syracuse in Sicily, | but that is | a thought, and | not a | proven fact."
+    },
+    {
+      "text": "And what comes after it is odd too, because scientists say nothing of comparable sophistication is known anywhere in the world for at least a thousand years.",
+      "caps": "And what *comes | after it is | odd too, *because | scientists say nothing | of comparable *sophistication | is known anywhere | in the *world | for at least | a *thousand years."
+    },
+    {
+      "text": "One source says machines this complex did not turn up again until the 14th century in western Europe.",
+      "caps": "One *source says | machines this complex | did not *turn | up again until | the 14th *century | in western Europe."
+    },
+    {
+      "text": "A thousand years is a very long gap, so for a very long time afterward nobody is known to have made anything like it.",
+      "caps": "A *thousand years | is a very | *long gap, so for | a very long time | *afterward nobody is | known to have | *made anything like it."
+    },
+    {
+      "text": "Scientific American puts it as nothing of comparable technological sophistication being known anywhere in the world for at least a millennium afterward.",
+      "caps": "*Scientific American | puts it as nothing | of comparable *technological | sophistication being known | anywhere in the *world | for at least | a *millennium afterward."
+    },
+    {
+      "text": "And since the ship went down around 70 to 60 BC, the machine had to exist before then, so it is at least two thousand years old.",
+      "caps": "And since | the *ship went down | around *70 to 60 BC, | the machine had | to *exist before then, | so it is | at least *two thousand | years old."
+    },
+    {
+      "text": "And as one source puts it, there is nothing else like it in the historical record.",
+      "caps": "And as one | source puts it, | there is *nothing | else like it | in the | historical record."
+    },
+    {
+      "text": "Which brings us back to the divers, because they went down for sponges and came back with a lump that held something nothing else in the historical record matches.",
+      "caps": "Which *brings us | back to the | *divers, because they | went down for | *sponges and came | back with a | *lump that held | something nothing else | in the *historical | record matches."
+    },
+    {
+      "text": "So if this one only survived because a ship sank with it on board, what else did people make back then that we have never found?",
+      "caps": "So if this | one only survived | *because a ship | sank with it | on *board, what | else did people | *make back then | that we have | never *found?"
+    }
+  ]
+}
