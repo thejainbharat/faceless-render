@@ -1,0 +1,61 @@
+{
+ "duration": 66.528,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In 1898 a novelist wrote about a giant liner called Titan that people called unsinkable, and the Titanic was fourteen years away, so how much did he get right?",
+   "start": 0.3,
+   "end": 12.723
+  },
+  {
+   "i": 1,
+   "text": "The book is Futility, and its liner was about eight hundred feet long, when the Titanic was a bit over eight hundred and eighty.",
+   "start": 12.963,
+   "end": 21.016
+  },
+  {
+   "i": 2,
+   "text": "Then it hits an iceberg in the North Atlantic, and like the Titanic it didn't carry enough lifeboats.",
+   "start": 21.256,
+   "end": 27.382
+  },
+  {
+   "i": 3,
+   "text": "But the numbers drift apart, because only thirteen people survive in the book, and on the Titanic seven hundred and five did.",
+   "start": 27.622,
+   "end": 35.597
+  },
+  {
+   "i": 4,
+   "text": "After the Titanic sank the book was printed again with a number of changes, so the version people quote isn't quite the one from 1898.",
+   "start": 35.837,
+   "end": 45.506
+  },
+  {
+   "i": 5,
+   "text": "So was it a prophecy?",
+   "start": 45.746,
+   "end": 47.21
+  },
+  {
+   "i": 6,
+   "text": "Robertson said he merely tried to write a good story, with no idea of being a prophet.",
+   "start": 47.45,
+   "end": 52.572
+  },
+  {
+   "i": 7,
+   "text": "Scholars think the matches come from what he knew about ships, and he was a former sailor and a captain's son.",
+   "start": 52.812,
+   "end": 58.82
+  },
+  {
+   "i": 8,
+   "text": "So maybe it was less a prophecy and more a sailor's guess, and which part do you think was the hardest to guess?",
+   "start": 59.06,
+   "end": 65.688
+  }
+ ]
+}

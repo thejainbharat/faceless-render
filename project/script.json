@@ -1,0 +1,53 @@
+{
+ "title": "A Book Predicted the Titanic 14 Years Early. How Close?",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.24,
+ "music": "bed",
+ "sources": [
+  "Royal Museums Greenwich, 'Futility: how a novel foreshadowed the sinking of the Titanic'",
+  "Mental Floss, 'The Novel That Predicted the Titanic Disaster'",
+  "Gizmodo, 'The Novella That Predicted the Wreck of the Titanic'",
+  "Wikipedia, 'The Wreck of the Titan: Or, Futility'"
+ ],
+ "lines": [
+  {
+   "text": "In 1898 a novelist wrote about an unsinkable liner called Titan, and the Titanic was fourteen years away, so how much did he get right?",
+   "caps": "In *1898 | a novelist | wrote about | an *unsinkable | liner called *Titan | and the *Titanic | was fourteen | *years away | so how much | did he | get *right"
+  },
+  {
+   "text": "The book is Futility, and its liner was about eight hundred feet long, when the Titanic was a bit over eight hundred and eighty.",
+   "caps": "The book is | *Futility | and its liner | was about | *eight hundred | feet long | when the *Titanic | was a bit over | eight hundred | and *eighty"
+  },
+  {
+   "text": "Then it hits an iceberg in the North Atlantic, and like the Titanic it didn't carry enough lifeboats.",
+   "caps": "Then it hits | an *iceberg | in the | North *Atlantic | and like | the Titanic | it didn't carry | enough *lifeboats"
+  },
+  {
+   "text": "But only thirteen people survive in the book, and on the Titanic seven hundred and five did.",
+   "caps": "But only | *thirteen | people survive | in the book | and on the Titanic | seven hundred | and *five did"
+  },
+  {
+   "text": "After the Titanic sank the book was printed again, with a number of changes.",
+   "caps": "After the Titanic | *sank | the book was | *printed again | with a number | of *changes"
+  },
+  {
+   "text": "So was it a prophecy?",
+   "caps": "So was it | a *prophecy"
+  },
+  {
+   "text": "Robertson said he merely tried to write a good story, with no idea of being a prophet.",
+   "caps": "Robertson said | he *merely | tried to write | a good *story | with no idea | of being | a *prophet"
+  },
+  {
+   "text": "Scholars think the matches come from what he knew about ships, and he was a former sailor and a captain's son.",
+   "caps": "Scholars think | the *matches | come from | what he knew | about *ships | and he was | a former *sailor | and a | *captain's son"
+  },
+  {
+   "text": "So maybe it was less a prophecy and more a sailor's guess, and which part was the hardest to guess?",
+   "caps": "So maybe | it was less | a *prophecy | and more | a *sailor's guess | and which part | was the *hardest | to guess"
+  }
+ ]
+}

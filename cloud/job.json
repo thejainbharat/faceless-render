@@ -1,0 +1,14 @@
+{
+ "name": "futility-titan-novel",
+ "tag": "prep-futility-titan-novel-1229-184007",
+ "steps": [
+  "voice",
+  "words"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
