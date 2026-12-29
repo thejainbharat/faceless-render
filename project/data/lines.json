@@ -1,0 +1,67 @@
+{
+ "duration": 58.324,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In the quietest room on Earth, the loudest thing is you.",
+   "start": 0.3,
+   "end": 3.567
+  },
+  {
+   "i": 1,
+   "text": "It's a room at Microsoft in Redmond, and it holds the Guinness record for the quietest place on the planet.",
+   "start": 3.807,
+   "end": 10.287
+  },
+  {
+   "i": 2,
+   "text": "Guinness verified it in twenty fifteen, with a background noise of about minus twenty decibels, which is below zero.",
+   "start": 10.527,
+   "end": 18.116
+  },
+  {
+   "i": 3,
+   "text": "The old record was minus thirteen, and this room measured about minus twenty.",
+   "start": 18.356,
+   "end": 23.322
+  },
+  {
+   "i": 4,
+   "text": "The room is lined with wedge shaped sound absorbers that take the vibrations in the air and dampen them.",
+   "start": 23.562,
+   "end": 30.021
+  },
+  {
+   "i": 5,
+   "text": "And once the sound is gone, visitors report that you start hearing your own body.",
+   "start": 30.261,
+   "end": 35.096
+  },
+  {
+   "i": 6,
+   "text": "They say they can hear blood rushing through their veins, and even their scalp moving across their skull.",
+   "start": 35.336,
+   "end": 41.178
+  },
+  {
+   "i": 7,
+   "text": "And the noise your own body makes quickly becomes disconcerting.",
+   "start": 41.418,
+   "end": 45.126
+  },
+  {
+   "i": 8,
+   "text": "There's a limit to how quiet our planet can get, about minus twenty three decibels, and this room gets amazingly close to it.",
+   "start": 45.366,
+   "end": 53.356
+  },
+  {
+   "i": 9,
+   "text": "So if you walked in tonight, which sound do you think you'd notice first?",
+   "start": 53.596,
+   "end": 57.484
+  }
+ ]
+}

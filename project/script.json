@@ -1,0 +1,58 @@
+{
+ "title": "The Quietest Room on Earth Makes You Hear Yourself",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lead": 0.3,
+ "outro": 0.6,
+ "gap": 0.24,
+ "music": "bed",
+ "sources": [
+  "NBC News 2015, Microsoft's anechoic chamber sets record for quietest place in the world (Building 87, Redmond)",
+  "Guinness World Records news, Oct 2015: -20.35 dBA, previous record -13 dBA at Orfield Laboratories",
+  "Mental Floss, Microsoft audio lab named world's quietest place",
+  "ScienceAlert and TIME on visitors hearing their own body in anechoic chambers",
+  "Br\u00fcel & Kj\u00e6r blog, the world's quietest room"
+ ],
+ "lines": [
+  {
+   "text": "In the quietest room on Earth, the loudest thing is you.",
+   "caps": "In the *quietest | room on *Earth | the *loudest thing | is *you"
+  },
+  {
+   "text": "It's a room at Microsoft in Redmond, and it holds the Guinness record for the quietest place on the planet.",
+   "caps": "It's a room | at *Microsoft | in Redmond | and it holds | the *Guinness record | for the *quietest place | on the planet"
+  },
+  {
+   "text": "Guinness verified it in twenty fifteen, with a background noise of about minus twenty decibels, which is below zero.",
+   "caps": "Guinness verified it | in *twenty fifteen | background noise | of about | *minus twenty | decibels | which is *below zero"
+  },
+  {
+   "text": "The old record was minus thirteen, and this room measured about minus twenty.",
+   "caps": "The old record | was *minus thirteen | and this room | measured about | *minus twenty"
+  },
+  {
+   "text": "The room is lined with wedge shaped sound absorbers that take the vibrations in the air and dampen them.",
+   "caps": "The room is lined | with *wedge shaped | sound *absorbers | that take the | *vibrations | in the air | and *dampen them"
+  },
+  {
+   "text": "And once the sound is gone, visitors report that you start hearing your own body.",
+   "caps": "And once | the sound is *gone | *visitors report | that you start | hearing your | own *body"
+  },
+  {
+   "text": "They say they can hear blood rushing through their veins, and even their scalp moving across their skull.",
+   "caps": "They say they can hear | *blood rushing | through their *veins | and even their | *scalp moving | across their *skull"
+  },
+  {
+   "text": "And the noise your own body makes quickly becomes disconcerting.",
+   "caps": "And the noise | your own body makes | quickly becomes | *disconcerting"
+  },
+  {
+   "text": "There's a limit to how quiet our planet can get, about minus twenty three decibels, and this room gets amazingly close to it.",
+   "caps": "There's a *limit | to how quiet | our planet can get | about *minus twenty three | decibels | and this room | gets *amazingly close | to it"
+  },
+  {
+   "text": "So if you walked in tonight, which sound do you think you'd notice first?",
+   "caps": "So if you *walked in | tonight | which *sound | do you think | you'd *notice first"
+  }
+ ]
+}
