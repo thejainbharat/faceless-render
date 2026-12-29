@@ -1,0 +1,10 @@
+{
+ "name": "anechoic-quietest-room",
+ "tag": "render-anechoic-quietest-room-1229-000759",
+ "fps": 30,
+ "parts": 3,
+ "software_gl": false,
+ "qs": "",
+ "piece": 6,
+ "piece_timeout": 1200
+}
