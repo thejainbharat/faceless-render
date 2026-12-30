@@ -1,0 +1,10 @@
+{
+ "name": "hubble-blurry-mirror",
+ "tag": "render-hubble-blurry-mirror-1230-185805",
+ "fps": 30,
+ "parts": 4,
+ "software_gl": false,
+ "qs": "",
+ "piece": 6,
+ "piece_timeout": 1200
+}
