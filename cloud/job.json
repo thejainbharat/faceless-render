@@ -1,0 +1,10 @@
+{
+ "name": "ffo-hist-3f",
+ "tag": "render-ffo-hist-3f-1230-135013",
+ "fps": 30,
+ "parts": 12,
+ "software_gl": false,
+ "qs": "",
+ "piece": 6,
+ "piece_timeout": 1200
+}
