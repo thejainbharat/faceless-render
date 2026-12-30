@@ -1,0 +1,51 @@
+name: hf-render
+# en23: one encrypted pack with everything, many frame ranges. results come back encrypted like the other hf jobs
+on:
+  push:
+    branches: ['hf/**']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      tag: ${{ steps.p.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "matrix=$(jq -c .sections job/job.json)" >> "$GITHUB_OUTPUT"
+          T=$(jq -r .tag job/job.json); echo "tag=$T" >> "$GITHUB_OUTPUT"
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --target "$GITHUB_SHA" --prerelease --title "$T" --notes "render job (encrypted)"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        sec: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          for i in 1 2 3 4; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && break; sleep $((i * 10)); done
+          command -v ffmpeg >/dev/null
+      - name: Unlock
+        env:
+          HF_KEY: ${{ secrets.HF_RENDER_KEY }}
+        run: |
+          mkdir w; openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -pass env:HF_KEY -in job/all.tar.enc | tar -C w -xf -
+      - name: Film ${{ matrix.sec }}
+        run: cd w && bash run.sh "${{ matrix.sec }}" "$GITHUB_WORKSPACE/out.mp4"
+      - name: Lock and hand over
+        env:
+          HF_KEY: ${{ secrets.HF_RENDER_KEY }}
+        run: |
+          [ -s out.mp4 ]
+          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -md sha256 -salt -pass env:HF_KEY -in out.mp4 -out "${{ matrix.sec }}.mp4.enc"
+          for i in 1 2 3; do gh release upload "${{ needs.plan.outputs.tag }}" "${{ matrix.sec }}.mp4.enc" --clobber && break; sleep 5; done
