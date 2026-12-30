@@ -1,0 +1,55 @@
+{
+ "duration": 67.602,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "So scientists tested them, and they did not find a stranger.",
+   "start": 0.25,
+   "end": 3.992
+  },
+  {
+   "i": 1,
+   "text": "They found that Earth and the Moon are nearly identical in their isotopes, which are versions of the same element with different numbers of neutrons, and that is far more similar than two separate bodies should be.",
+   "start": 4.292,
+   "end": 16.897
+  },
+  {
+   "i": 2,
+   "text": "Lunar samples have a very similar oxygen makeup to Earth, and earlier measurements of chromium, calcium, titanium and zirconium told the same story.",
+   "start": 17.197,
+   "end": 27.842
+  },
+  {
+   "i": 3,
+   "text": "A Max Planck write-up of the newest work says it plainly, that Earth and Moon are indistinguishable in this respect.",
+   "start": 28.142,
+   "end": 35.28
+  },
+  {
+   "i": 4,
+   "text": "Most models assume the Moon was formed almost exclusively from Theia.",
+   "start": 35.58,
+   "end": 40.061
+  },
+  {
+   "i": 5,
+   "text": "So either the Moon is made of another planet that happens to be almost a copy of Earth, or something else is going on.",
+   "start": 40.361,
+   "end": 47.786
+  },
+  {
+   "i": 6,
+   "text": "Scientists have two main ideas for it, and one is that Theia and Earth were alike from the start, and the other is that the impact was so hot that the vapor mixed everything together and erased the differences.",
+   "start": 48.086,
+   "end": 61.318
+  },
+  {
+   "i": 7,
+   "text": "The first one is described as unlikely, so a new study went to look at the rocks again.",
+   "start": 61.618,
+   "end": 66.802
+  }
+ ]
+}

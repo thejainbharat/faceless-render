@@ -1,0 +1,52 @@
+{
+  "title": "Moon Theia chapter 3: Same rock",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "NASA Apollo sample curator (curator.jsc.nasa.gov/lunar)",
+    "NASA",
+    "University of Chicago, formation of Earth and the Moon explained",
+    "Max Planck Society, Theia and Earth were neighbors (Science, 20 Nov 2025)",
+    "Scientific American, lost planet Theia",
+    "Eos, Earth rocks and Moon rocks are more different than we thought",
+    "ScienceDaily, Cano, Sharp and Shearer, Nature Geoscience, March 2020"
+  ],
+  "lines": [
+    {
+      "text": "So scientists tested them, and they did not find a stranger.",
+      "caps": "So *scientists tested | *them, and they | did not *find | a *stranger."
+    },
+    {
+      "text": "They found that Earth and the Moon are nearly identical in their isotopes, which are versions of the same element with different numbers of neutrons, and that is far more similar than two separate bodies should be.",
+      "caps": "They *found that | *Earth and the | Moon are *nearly | *identical in their | *isotopes, which are | *versions of the | same *element with | *different numbers of | *neutrons, and that | is far *more | *similar than two | *separate bodies | *should be."
+    },
+    {
+      "text": "Lunar samples have a very similar oxygen makeup to Earth, and earlier measurements of chromium, calcium, titanium and zirconium told the same story.",
+      "caps": "Lunar *samples have | a very *similar | *oxygen makeup to | Earth, and *earlier | *measurements of chromium, | *calcium, titanium and | *zirconium told the | same *story."
+    },
+    {
+      "text": "A Max Planck write-up of the newest work says it plainly, that Earth and Moon are indistinguishable in this respect.",
+      "caps": "A Max *Planck | *write-up of the | *newest work says | it *plainly, that | *Earth and Moon | are *indistinguishable in | this *respect."
+    },
+    {
+      "text": "Most models assume the Moon was formed almost exclusively from Theia.",
+      "caps": "Most *models assume | the *Moon was | formed almost *exclusively | from *Theia."
+    },
+    {
+      "text": "So either the Moon is made of another planet that happens to be almost a copy of Earth, or something else is going on.",
+      "caps": "So *either the | *Moon is made | of *another planet | that *happens to | be *almost a | copy of *Earth, | or *something else | is *going on."
+    },
+    {
+      "text": "Scientists have two main ideas for it, and one is that Theia and Earth were alike from the start, and the other is that the impact was so hot that the vapor mixed everything together and erased the differences.",
+      "caps": "*Scientists have two | main *ideas for | it, and *one | is that *Theia | and *Earth were | *alike from the | *start, and the | *other is that | the *impact was | so *hot that | the *vapor mixed | *everything together and | erased the *differences."
+    },
+    {
+      "text": "The first one is described as unlikely, so a new study went to look at the rocks again.",
+      "caps": "The *first one | is *described as | *unlikely, so a | new *study went | to *look at | the rocks *again."
+    }
+  ]
+}
