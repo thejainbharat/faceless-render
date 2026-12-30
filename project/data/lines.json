@@ -1,0 +1,37 @@
+{
+ "duration": 44.647,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The Moon should be mostly made of a planet that no longer exists, but when we tested the rocks, they looked like Earth.",
+   "start": 0.25,
+   "end": 7.395
+  },
+  {
+   "i": 1,
+   "text": "And that is a real puzzle, because the early models said the Moon's rocks should look different from Earth's, and they do not.",
+   "start": 7.695,
+   "end": 14.984
+  },
+  {
+   "i": 2,
+   "text": "A new study from 2025 says the lost planet may have been a close neighbor, and that is where we are going.",
+   "start": 15.284,
+   "end": 22.573
+  },
+  {
+   "i": 3,
+   "text": "Okay so, between 1969 and 1972, six Apollo missions went to the Moon and brought back 382 kilograms of rock, soil and core samples.",
+   "start": 22.873,
+   "end": 35.634
+  },
+  {
+   "i": 4,
+   "text": "So scientists had real Moon rock to test, and the story they built about where it came from starts with a planet that hit us.",
+   "start": 35.934,
+   "end": 43.847
+  }
+ ]
+}

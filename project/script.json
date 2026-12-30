@@ -1,0 +1,40 @@
+{
+  "title": "Moon Theia chapter 1: The rocks from the Moon",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "NASA Apollo sample curator (curator.jsc.nasa.gov/lunar)",
+    "NASA",
+    "University of Chicago, formation of Earth and the Moon explained",
+    "Max Planck Society, Theia and Earth were neighbors (Science, 20 Nov 2025)",
+    "Scientific American, lost planet Theia",
+    "Eos, Earth rocks and Moon rocks are more different than we thought",
+    "ScienceDaily, Cano, Sharp and Shearer, Nature Geoscience, March 2020"
+  ],
+  "lines": [
+    {
+      "text": "The Moon should be mostly made of a planet that no longer exists, but when we tested the rocks, they looked like Earth.",
+      "caps": "The Moon *should | be *mostly made | of a *planet | that no *longer | *exists, but when | we *tested the | *rocks, they looked | like *Earth."
+    },
+    {
+      "text": "And that is a real puzzle, because the early models said the Moon's rocks should look different from Earth's, and they do not.",
+      "caps": "*And that is | a real *puzzle, | *because the early | *models said the | *Moon's rocks should | look *different from | *Earth's, and they | *do not."
+    },
+    {
+      "text": "A new study from 2025 says the lost planet may have been a close neighbor, and that is where we are going.",
+      "caps": "A new *study | from *2025 says | the lost *planet | may *have been | a close *neighbor, | *and that is | *where we | are *going."
+    },
+    {
+      "text": "Okay so, between 1969 and 1972, six Apollo missions went to the Moon and brought back 382 kilograms of rock, soil and core samples.",
+      "caps": "Okay so, *between | 1969 and *1972, | six Apollo *missions | *went to the | Moon and *brought | back 382 *kilograms | of *rock, soil | and core *samples."
+    },
+    {
+      "text": "So scientists had real Moon rock to test, and the story they built about where it came from starts with a planet that hit us.",
+      "caps": "So *scientists had | *real Moon rock | to *test, and | the *story they | *built about where | it *came from | *starts with a | *planet that | *hit us."
+    }
+  ]
+}
