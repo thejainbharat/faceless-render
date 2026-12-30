@@ -1,0 +1,37 @@
+{
+ "duration": 32.356,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Scientists think the Moon formed about 4.5 billion years ago, when a planet about the size of Mars hit the young Earth.",
+   "start": 0.25,
+   "end": 8.84
+  },
+  {
+   "i": 1,
+   "text": "They call that planet Theia, and scientists think the collision ripped apart early Earth's crust and vaporized rock and metal from both worlds.",
+   "start": 9.14,
+   "end": 18.105
+  },
+  {
+   "i": 2,
+   "text": "That vapor later clumped together into the Moon.",
+   "start": 18.405,
+   "end": 21.089
+  },
+  {
+   "i": 3,
+   "text": "The early models said the Moon should be made mostly of Theia, so its rocks should look different from Earth's.",
+   "start": 21.389,
+   "end": 27.481
+  },
+  {
+   "i": 4,
+   "text": "So if you test the rocks, you should find something that is not Earth.",
+   "start": 27.781,
+   "end": 31.556
+  }
+ ]
+}

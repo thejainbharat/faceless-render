@@ -1,0 +1,40 @@
+{
+  "title": "Moon Theia chapter 2: The planet that hit us",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "NASA Apollo sample curator (curator.jsc.nasa.gov/lunar)",
+    "NASA",
+    "University of Chicago, formation of Earth and the Moon explained",
+    "Max Planck Society, Theia and Earth were neighbors (Science, 20 Nov 2025)",
+    "Scientific American, lost planet Theia",
+    "Eos, Earth rocks and Moon rocks are more different than we thought",
+    "ScienceDaily, Cano, Sharp and Shearer, Nature Geoscience, March 2020"
+  ],
+  "lines": [
+    {
+      "text": "Scientists think the Moon formed about 4.5 billion years ago, when a planet about the size of Mars hit the young Earth.",
+      "caps": "*Scientists think the | Moon *formed about | 4.5 *billion years | *ago, when a | *planet about the | *size of Mars | *hit the | young *Earth."
+    },
+    {
+      "text": "They call that planet Theia, and scientists think the collision ripped apart early Earth's crust and vaporized rock and metal from both worlds.",
+      "caps": "They *call that | *planet Theia, and | *scientists think the | *collision ripped apart | early *Earth's crust | and *vaporized rock | and *metal from | both *worlds."
+    },
+    {
+      "text": "That vapor later clumped together into the Moon.",
+      "caps": "That *vapor later | clumped *together into | the *Moon."
+    },
+    {
+      "text": "The early models said the Moon should be made mostly of Theia, so its rocks should look different from Earth's.",
+      "caps": "The early *models | *said the Moon | *should be made | *mostly of Theia, | so its *rocks | should look *different | from *Earth's."
+    },
+    {
+      "text": "So if you test the rocks, you should find something that is not Earth.",
+      "caps": "So if *you | test the *rocks, | you *should find | *something that is | not *Earth."
+    }
+  ]
+}
