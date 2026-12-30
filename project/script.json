@@ -1,0 +1,56 @@
+{
+  "title": "Moon Theia chapter 5: Is Theia still in there?",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "NASA Apollo sample curator (curator.jsc.nasa.gov/lunar)",
+    "NASA",
+    "University of Chicago, formation of Earth and the Moon explained",
+    "Max Planck Society, Theia and Earth were neighbors (Science, 20 Nov 2025)",
+    "Scientific American, lost planet Theia",
+    "Eos, Earth rocks and Moon rocks are more different than we thought",
+    "ScienceDaily, Cano, Sharp and Shearer, Nature Geoscience, March 2020"
+  ],
+  "lines": [
+    {
+      "text": "Back in 2020, Erick Cano and colleagues at the University of New Mexico, in the journal Nature Geoscience, measured oxygen isotopes in Apollo samples with very high precision.",
+      "caps": "Back in *2020, | *Erick Cano and | *colleagues at the | *University of New | *Mexico, in the | journal Nature *Geoscience, | *measured oxygen isotopes | in Apollo *samples | with *very | high *precision."
+    },
+    {
+      "text": "Their samples included basalts, highland anorthosites, norites and volcanic glass.",
+      "caps": "Their samples *included | basalts, highland *anorthosites, | *norites and | *volcanic glass."
+    },
+    {
+      "text": "And they found that rocks from near the surface of the Moon matched Earth, but rocks that formed deeper in the lunar mantle had a distinct signature.",
+      "caps": "And they *found | that *rocks from | near the *surface | of the *Moon | *matched Earth, but | rocks that *formed | *deeper in the | lunar *mantle had | a distinct *signature."
+    },
+    {
+      "text": "The deep samples were the ones most different from Earth, and the team says that could mean the impact never completely mixed Theia and Earth.",
+      "caps": "The deep *samples | were the *ones | most *different from | *Earth, and the | *team says that | *could mean the | impact never *completely | *mixed Theia | and *Earth."
+    },
+    {
+      "text": "So scientists think a trace of Theia may still be sitting inside the Moon.",
+      "caps": "So *scientists think | a *trace of | *Theia may still | be *sitting inside | the *Moon."
+    },
+    {
+      "text": "But I should be honest, because the difference is small, and one scientist who was not part of the work said it does not completely turn the models on their heads.",
+      "caps": "But I *should | be *honest, because | the *difference is | *small, and one | *scientist who was | not *part of | the *work said | it *does not | *completely turn the | *models on | their *heads."
+    },
+    {
+      "text": "Cano himself said the difference might come from just the selection of samples that we got from NASA, and his team also offered another explanation, where vapor from Earth's mantle contaminated the Moon's upper layers.",
+      "caps": "Cano *himself said | the *difference might | *come from just | the *selection of | *samples that we | got from *NASA, | and his *team | also *offered another | *explanation, where vapor | from *Earth's mantle | *contaminated the Moon's | upper *layers."
+    },
+    {
+      "text": "So we have one study saying Theia was so much like Earth that you cannot tell them apart, and another saying maybe you can, if you dig deep enough.",
+      "caps": "So we *have | one study *saying | *Theia was so | much like *Earth | that you *cannot | tell them *apart, | and *another saying | *maybe you can, | if *you dig | deep *enough."
+    },
+    {
+      "text": "Which leaves a question nobody has answered yet, and it is whether the lost planet is hiding in plain sight, or whether it was Earth all along.",
+      "caps": "Which *leaves a | *question nobody has | *answered yet, and | it is *whether | the lost *planet | is *hiding in | plain *sight, or | *whether it was | Earth all *along."
+    }
+  ]
+}

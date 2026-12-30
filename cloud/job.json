@@ -1,0 +1,18 @@
+{
+ "name": "moon-theia-looks-like-earth-5",
+ "tag": "prep-moon-theia-looks-like-earth-5-1230-185751",
+ "steps": [
+  "voice",
+  "words",
+  "check",
+  "cues",
+  "mix",
+  "sheet"
+ ],
+ "voice": "kokoro",
+ "frames": "",
+ "sheet": "0.5 10",
+ "software_gl": false,
+ "qs": "",
+ "fps": 30
+}
