@@ -1,0 +1,36 @@
+{
+  "title": "Roman concrete chapter 2: The ash everyone credited",
+  "voice": "am_michael",
+  "speed": 1,
+  "lead": 0.25,
+  "outro": 0.5,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "MIT News, Roman concrete self-healing (Masic, Seymour et al., Science Advances 2023, 'Hot mixing: Mechanistic insights into the durability of ancient Roman concrete')",
+    "Nature Communications 2025, Pompeii construction site hot mixing (PMC, MIT News, Scientific American)",
+    "Scientific American, Roman concrete",
+    "ASME, Roman concrete",
+    "AIP, Roman concrete"
+  ],
+  "lines": [
+    {
+      "text": "The Romans made their concrete by combining lime with volcanic ash, and for a long time the ash got the credit."
+    },
+    {
+      "text": "The idea was that the key to its durability came down to one ingredient, which is volcanic ash, the kind scientists call pozzolan."
+    },
+    {
+      "text": "The ash really is part of the recipe, but many explanations stopped there, and look closely at a piece of Roman concrete and you find little white chunks scattered through it, which are called lime clasts."
+    },
+    {
+      "text": "In the first place, the ash is only one ingredient, because the mortar is made of lime and volcanic ash together, and then it is combined with stones to make the concrete."
+    },
+    {
+      "text": "So the question is what the lime is doing, and the chunks are the first clue."
+    },
+    {
+      "text": "Those chunks are where the story really starts."
+    }
+  ]
+}
