@@ -1,0 +1,43 @@
+{
+ "duration": 49.119,
+ "voice": "am_michael",
+ "speed": 1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The Romans made their concrete by combining lime with volcanic ash, and for a long time the ash got the credit.",
+   "start": 0.25,
+   "end": 7.284
+  },
+  {
+   "i": 1,
+   "text": "The idea was that the key to its durability came down to one ingredient, which is volcanic ash, the kind scientists call pozzolan.",
+   "start": 7.584,
+   "end": 16.83
+  },
+  {
+   "i": 2,
+   "text": "The ash really is part of the recipe, but many explanations stopped there, and look closely at a piece of Roman concrete and you find little white chunks scattered through it, which are called lime clasts.",
+   "start": 17.13,
+   "end": 29.871
+  },
+  {
+   "i": 3,
+   "text": "In the first place, the ash is only one ingredient, because the mortar is made of lime and volcanic ash together, and then it is combined with stones to make the concrete.",
+   "start": 30.171,
+   "end": 40.827
+  },
+  {
+   "i": 4,
+   "text": "So the question is what the lime is doing, and the chunks are the first clue.",
+   "start": 41.127,
+   "end": 45.516
+  },
+  {
+   "i": 5,
+   "text": "Those chunks are where the story really starts.",
+   "start": 45.816,
+   "end": 48.319
+  }
+ ]
+}
